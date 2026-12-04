@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:53:54+00:00",
+ "updated": "2026-12-04T22:31:33+00:00",
  "rows": [
   {
    "key": "premier-league",
@@ -11,29 +11,11 @@
    "minViews": 50000,
    "videos": [
     {
-     "id": "5XQK2_9QvOk",
-     "title": "Fluid Football From Manchester United! 😮‍💨",
-     "published": "2026-12-02T14:00:21+00:00",
-     "channel": "Premier League",
-     "views": 1018363,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/5XQK2_9QvOk/hqdefault.jpg"
-    },
-    {
-     "id": "LGMUBvH_nHo",
-     "title": "Twinkle Toes From Iliman Ndiaye ✨",
-     "published": "2026-12-02T11:01:14+00:00",
-     "channel": "Premier League",
-     "views": 625613,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/LGMUBvH_nHo/hqdefault.jpg"
-    },
-    {
      "id": "ctz3rLFAFvU",
      "title": "Bradley's Barcola's FIRST Premier League goal 🤩",
      "published": "2026-12-03T11:00:28+00:00",
      "channel": "Premier League",
-     "views": 520567,
+     "views": 560507,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/ctz3rLFAFvU/hqdefault.jpg"
     },
@@ -42,7 +24,7 @@
      "title": "You Won't Believe This Chelsea Comeback 🤯",
      "published": "2026-12-03T00:01:36+00:00",
      "channel": "Premier League",
-     "views": 387221,
+     "views": 402892,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/AoP_oBGmhOo/hqdefault.jpg"
     },
@@ -51,7 +33,7 @@
      "title": "Eberechi Eze Haunts Spurs Again! | Tottenham Hotspur v Arsenal 2025/26",
      "published": "2026-12-02T15:00:27+00:00",
      "channel": "Premier League",
-     "views": 353281,
+     "views": 383041,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/dnIZuy8DKLc/hqdefault.jpg"
     },
@@ -60,7 +42,7 @@
      "title": "Pure ART From Man City 🤌",
      "published": "2026-12-03T14:01:37+00:00",
      "channel": "Premier League",
-     "views": 258739,
+     "views": 333068,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/tlG--t3PU7c/hqdefault.jpg"
     },
@@ -69,34 +51,52 @@
      "title": "Erling Haaland UNLEASHED 🏎️💨",
      "published": "2026-12-03T16:17:04+00:00",
      "channel": "Premier League",
-     "views": 212923,
+     "views": 310629,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/WBio35lS0ns/hqdefault.jpg"
-    },
-    {
-     "id": "NkeYXYgZHF0",
-     "title": "Elliot Anderson Was One Step Ahead 🔥",
-     "published": "2026-12-02T16:14:09+00:00",
-     "channel": "Premier League",
-     "views": 54589,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/NkeYXYgZHF0/hqdefault.jpg"
     },
     {
      "id": "_ySYnsbuXtE",
      "title": "EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights",
      "published": "2026-12-04T08:00:04+00:00",
      "channel": "Premier League",
-     "views": 52952,
+     "views": 198741,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/_ySYnsbuXtE/hqdefault.jpg"
+    },
+    {
+     "id": "4cXqjfHU7Nk",
+     "title": "That Is RIDICULOUS Nicolas Jackson 🤩",
+     "published": "2026-12-04T16:30:35+00:00",
+     "channel": "Premier League",
+     "views": 65657,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/4cXqjfHU7Nk/hqdefault.jpg"
+    },
+    {
+     "id": "NkeYXYgZHF0",
+     "title": "Elliot Anderson Was One Step Ahead 🔥",
+     "published": "2026-12-02T16:14:09+00:00",
+     "channel": "Premier League",
+     "views": 56862,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/NkeYXYgZHF0/hqdefault.jpg"
+    },
+    {
+     "id": "ZXKusCB2wXQ",
+     "title": "How Does Hull City Create Chances With Low Possession? 🤨",
+     "published": "2026-12-04T11:50:34+00:00",
+     "channel": "Premier League",
+     "views": 38778,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/ZXKusCB2wXQ/hqdefault.jpg"
     },
     {
      "id": "uuG2xdvM3io",
      "title": "Why Nobody Can Stop England’s Most Dangerous Player",
      "published": "2026-12-03T12:00:31+00:00",
      "channel": "Premier League",
-     "views": 33143,
+     "views": 37046,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/uuG2xdvM3io/hqdefault.jpg"
     }
@@ -114,103 +114,94 @@
    "minViews": 10000,
    "videos": [
     {
-     "id": "Jp0RtPG1GCc",
-     "title": "FC BARCELONA 2 - 1 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
-     "published": "2026-12-02T23:00:05+00:00",
+     "id": "Di0bYFtllLU",
+     "title": "REFCAM FC Barcelona vs Atlético de Madrid",
+     "published": "2026-12-04T14:17:05+00:00",
      "channel": "LALIGA EA SPORTS",
-     "views": 1247250,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/Jp0RtPG1GCc/hqdefault.jpg"
-    },
-    {
-     "id": "y5XmrBuZZmA",
-     "title": "REAL SOCIEDAD 0 - 4 REAL MADRID | RESUMEN LALIGA EA SPORTS",
-     "published": "2026-12-02T23:00:38+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 402120,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/y5XmrBuZZmA/hqdefault.jpg"
-    },
-    {
-     "id": "lHLbAhmry90",
-     "title": "Por ahí no, Marcos Llorente",
-     "published": "2026-12-03T11:36:00+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 181846,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/lHLbAhmry90/hqdefault.jpg"
-    },
-    {
-     "id": "GNM7BRdEjaQ",
-     "title": "Los 15 MEJORES GOLAZOS DE FALTA del REAL MADRID en LALIGA desde la 2015/16 🎯",
-     "published": "2026-12-03T17:00:02+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 114369,
+     "views": 150925,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/GNM7BRdEjaQ/hqdefault.jpg"
-    },
-    {
-     "id": "m5lMrfRBd8E",
-     "title": "LAMINE YAMAL, lesionado hasta 2027. ¿Alternativas? | LALIGA FANTASY SHOW #13",
-     "published": "2026-12-03T17:02:29+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 97394,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/m5lMrfRBd8E/hqdefault.jpg"
-    },
-    {
-     "id": "AOWdkDHmhTk",
-     "title": "El regalo de ARDA GÜLER a un fan",
-     "published": "2026-12-03T21:00:03+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 75320,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/AOWdkDHmhTk/hqdefault.jpg"
-    },
-    {
-     "id": "_4IVqoAyO-A",
-     "title": "FC BARCELONA vs ATLÉTICO DE MADRID | RUEDA DE PRENSA",
-     "published": "2026-12-02T23:32:37+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 19176,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/_4IVqoAyO-A/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/Di0bYFtllLU/hqdefault.jpg"
     },
     {
      "id": "E7AaiWy5KRU",
      "title": "El golazo de falta de ARDA GÜLER",
      "published": "2026-12-04T09:35:49+00:00",
      "channel": "LALIGA EA SPORTS",
-     "views": 17377,
+     "views": 115218,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/E7AaiWy5KRU/hqdefault.jpg"
     },
     {
-     "id": "9z7qcWWrOgM",
-     "title": "El hat-trick perfecto de RAPHINHA",
-     "published": "2026-12-03T13:00:24+00:00",
+     "id": "cXVIsEBpOgI",
+     "title": "REFCAM Real Sociedad vs Real Madrid",
+     "published": "2026-12-04T16:30:29+00:00",
      "channel": "LALIGA EA SPORTS",
-     "views": 17133,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/9z7qcWWrOgM/hqdefault.jpg"
-    },
-    {
-     "id": "BFJpiztDGK8",
-     "title": "Ángel Pérez: TOP 1 regates del Alavés",
-     "published": "2026-12-03T17:00:02+00:00",
-     "channel": "LALIGA EA SPORTS",
-     "views": 13274,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/BFJpiztDGK8/hqdefault.jpg"
+     "views": 60713,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/cXVIsEBpOgI/hqdefault.jpg"
     },
     {
      "id": "mnnADv19cbM",
      "title": "Sørloth ✨",
      "published": "2026-12-04T03:00:00+00:00",
      "channel": "LALIGA EA SPORTS",
-     "views": 10910,
+     "views": 25041,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/mnnADv19cbM/hqdefault.jpg"
+    },
+    {
+     "id": "o9LJouXuqxw",
+     "title": "Un gol 'made in' LAMINE YAMAL",
+     "published": "2026-12-04T15:00:12+00:00",
+     "channel": "LALIGA EA SPORTS",
+     "views": 24514,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/o9LJouXuqxw/hqdefault.jpg"
+    },
+    {
+     "id": "4vJaoSv9eMw",
+     "title": "🔴 DEPORTIVO ALAVÉS vs RCD ESPANYOL - PREVIA DEL PARTIDO",
+     "published": "2026-12-04T20:24:23+00:00",
+     "channel": "LALIGA EA SPORTS",
+     "views": 21699,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/4vJaoSv9eMw/hqdefault.jpg"
+    },
+    {
+     "id": "bxfKioYS_YY",
+     "title": "ATLÉTICO DE MADRID 5-1 REAL BETIS 2015/16 | Resumen ampliado",
+     "published": "2026-12-04T11:00:07+00:00",
+     "channel": "LALIGA EA SPORTS",
+     "views": 8351,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/bxfKioYS_YY/hqdefault.jpg"
+    },
+    {
+     "id": "W2dH1LuYGz8",
+     "title": "Dentro del ELCHE CF con MARTIM NETO y GERMÁN VALERA | The Backgrounds FC27",
+     "published": "2026-12-04T09:00:33+00:00",
+     "channel": "LALIGA EA SPORTS",
+     "views": 6511,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/W2dH1LuYGz8/hqdefault.jpg"
+    },
+    {
+     "id": "d5ve3IZzo6s",
+     "title": "FC Barcelona 4 - 1 Celta 2019/20 PARTIDO COMPLETO",
+     "published": "2026-12-04T18:30:27+00:00",
+     "channel": "LALIGA EA SPORTS",
+     "views": 4526,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/d5ve3IZzo6s/hqdefault.jpg"
+    },
+    {
+     "id": "qseEvlRZRUA",
+     "title": "LUCAS BOYÉ. 💙",
+     "published": "2026-12-04T20:22:22+00:00",
+     "channel": "LALIGA EA SPORTS",
+     "views": 2125,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/qseEvlRZRUA/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -230,7 +221,7 @@
      "title": "Keep an eye on the ball 👀",
      "published": "2026-12-01T16:30:27+00:00",
      "channel": "UEFA",
-     "views": 2689685,
+     "views": 3056728,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/RkgX__ZMEdc/hqdefault.jpg"
     },
@@ -239,7 +230,7 @@
      "title": "Adeyemi 😳",
      "published": "2026-12-03T15:00:25+00:00",
      "channel": "UEFA",
-     "views": 456966,
+     "views": 809371,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/NZlWBCLpCAU/hqdefault.jpg"
     },
@@ -248,43 +239,34 @@
      "title": "EVERY Neymar Champions League Goal 🇧🇷",
      "published": "2026-11-30T18:00:09+00:00",
      "channel": "UEFA",
-     "views": 291966,
+     "views": 318814,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/OcbtTtASE74/hqdefault.jpg"
-    },
-    {
-     "id": "Fw5ku2RBX_I",
-     "title": "Commitment to the cause from Deniz Gül 🦁",
-     "published": "2026-12-03T12:00:37+00:00",
-     "channel": "UEFA",
-     "views": 185853,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/Fw5ku2RBX_I/hqdefault.jpg"
-    },
-    {
-     "id": "yqDC87-Rprc",
-     "title": "The switch of direction 😮‍💨",
-     "published": "2026-11-30T12:38:46+00:00",
-     "channel": "UEFA",
-     "views": 183426,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/yqDC87-Rprc/hqdefault.jpg"
     },
     {
      "id": "y8ZCxdrr2vo",
      "title": "Julián Alvarez’s free-kick goal!",
      "published": "2026-12-03T17:00:16+00:00",
      "channel": "UEFA",
-     "views": 174128,
+     "views": 270482,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/y8ZCxdrr2vo/hqdefault.jpg"
+    },
+    {
+     "id": "Fw5ku2RBX_I",
+     "title": "Commitment to the cause from Deniz Gül 🦁",
+     "published": "2026-12-03T12:00:37+00:00",
+     "channel": "UEFA",
+     "views": 229696,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/Fw5ku2RBX_I/hqdefault.jpg"
     },
     {
      "id": "loxtalFTSCk",
      "title": "İsmail Yüksek a step ahead!",
      "published": "2026-12-02T12:00:16+00:00",
      "channel": "UEFA",
-     "views": 116340,
+     "views": 122358,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/loxtalFTSCk/hqdefault.jpg"
     },
@@ -293,7 +275,7 @@
      "title": "Smart 🧠",
      "published": "2026-12-02T15:00:01+00:00",
      "channel": "UEFA",
-     "views": 92384,
+     "views": 97063,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/bgZq2ks0vKI/hqdefault.jpg"
     },
@@ -302,7 +284,7 @@
      "title": "This Lille comeback vs Bayern München!",
      "published": "2026-12-01T11:55:53+00:00",
      "channel": "UEFA",
-     "views": 78438,
+     "views": 80430,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/scLcHNDski4/hqdefault.jpg"
     },
@@ -311,9 +293,27 @@
      "title": "Alison’s assist for Isak!",
      "published": "2026-12-02T17:00:17+00:00",
      "channel": "UEFA",
-     "views": 73414,
+     "views": 76351,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/8yz8sNJMJ7s/hqdefault.jpg"
+    },
+    {
+     "id": "EDpvanqeNd4",
+     "title": "Brilliant from Iago Aspas!",
+     "published": "2026-12-04T14:40:24+00:00",
+     "channel": "UEFA",
+     "views": 73149,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/EDpvanqeNd4/hqdefault.jpg"
+    },
+    {
+     "id": "gt25zHJC4Ow",
+     "title": "Hazard’s footwork",
+     "published": "2026-12-04T17:00:12+00:00",
+     "channel": "UEFA",
+     "views": 73008,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/gt25zHJC4Ow/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -329,38 +329,29 @@
    "minViews": 10000,
    "videos": [
     {
-     "id": "cRisdLtVM0k",
-     "title": "WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
-     "published": "2026-12-04T03:23:29+00:00",
+     "id": "KDT-_WL_TK8",
+     "title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
+     "published": "2026-12-04T05:44:37+00:00",
      "channel": "NBA",
-     "views": 481164,
+     "views": 235355,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/cRisdLtVM0k/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/KDT-_WL_TK8/hqdefault.jpg"
     },
     {
      "id": "buvwyeLqkQw",
      "title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
      "published": "2026-12-04T03:47:14+00:00",
      "channel": "NBA",
-     "views": 132383,
+     "views": 194516,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/buvwyeLqkQw/hqdefault.jpg"
-    },
-    {
-     "id": "KDT-_WL_TK8",
-     "title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
-     "published": "2026-12-04T05:44:37+00:00",
-     "channel": "NBA",
-     "views": 120454,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/KDT-_WL_TK8/hqdefault.jpg"
     },
     {
      "id": "9N5FLtbhOmw",
      "title": "NBA's Nightly Recap | December 3, 2026",
      "published": "2026-12-04T07:07:16+00:00",
      "channel": "NBA",
-     "views": 67994,
+     "views": 191269,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/9N5FLtbhOmw/hqdefault.jpg"
     },
@@ -369,7 +360,7 @@
      "title": "NBA's Top 10 Plays of the Night | December 3, 2026",
      "published": "2026-12-04T06:59:28+00:00",
      "channel": "NBA",
-     "views": 50538,
+     "views": 120345,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/cp3kPqgpXag/hqdefault.jpg"
     },
@@ -378,72 +369,54 @@
      "title": "Klay Thompson Climbs to No. 3 ALL-TIME in Made Threes! 🎯 | December 3, 2026",
      "published": "2026-12-04T03:43:21+00:00",
      "channel": "NBA",
-     "views": 39637,
+     "views": 52716,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ttOuhDTw6ro/hqdefault.jpg"
-    },
-    {
-     "id": "ymlSe967Gys",
-     "title": "Klay Thompson makes history & moves into 3rd all-time in 3PM 🙌",
-     "published": "2026-12-04T02:20:01+00:00",
-     "channel": "NBA",
-     "views": 36209,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/ymlSe967Gys/hqdefault.jpg"
     },
     {
      "id": "sdWRPNQTOB8",
      "title": "Klay Thompson shows love to those who came before him 👏",
      "published": "2026-12-04T04:00:33+00:00",
      "channel": "NBA",
-     "views": 30398,
+     "views": 46161,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/sdWRPNQTOB8/hqdefault.jpg"
-    },
-    {
-     "id": "0wWnW2g0iqs",
-     "title": "Klay Thompson moving up the 3PM list in NBA history 👌",
-     "published": "2026-12-04T02:37:43+00:00",
-     "channel": "NBA",
-     "views": 29784,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/0wWnW2g0iqs/hqdefault.jpg"
     },
     {
      "id": "ECtNhVyXfZc",
      "title": "Klay Thompson Talks his HISTORIC Night! The Association Crew Reacts | The Association",
      "published": "2026-12-04T04:17:46+00:00",
      "channel": "NBA",
-     "views": 25387,
+     "views": 32974,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ECtNhVyXfZc/hqdefault.jpg"
     },
     {
-     "id": "08gyvZiv8Ww",
-     "title": "Klay Thompson Makes HISTORY! Moves to No. 3 in All-Time Three-Pointers Made 👌 | December 3, 2026",
-     "published": "2026-12-04T02:32:37+00:00",
+     "id": "7f2QOm6lYEY",
+     "title": "The FIRST Emirates NBA Cup Quarterfinals Gave Us THIS Ending 🤯",
+     "published": "2026-12-04T16:41:19+00:00",
      "channel": "NBA",
-     "views": 25044,
+     "views": 27453,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/08gyvZiv8Ww/hqdefault.jpg"
-    },
-    {
-     "id": "Mw5v8PlXuJQ",
-     "title": "James Harden records his 9,000th career assist",
-     "published": "2026-12-04T03:13:19+00:00",
-     "channel": "NBA",
-     "views": 19669,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/Mw5v8PlXuJQ/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/7f2QOm6lYEY/hqdefault.jpg"
     },
     {
      "id": "9IcE1hjTQhA",
      "title": "EXTENDED: WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
      "published": "2026-12-04T05:57:33+00:00",
      "channel": "NBA",
-     "views": 16518,
+     "views": 26732,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/9IcE1hjTQhA/hqdefault.jpg"
+    },
+    {
+     "id": "e1eY7a__Uak",
+     "title": "Klay Thompson talk about his emotions before moving to No. 3 all-time on the 3PM list 👌",
+     "published": "2026-12-04T04:02:31+00:00",
+     "channel": "NBA",
+     "views": 12326,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/e1eY7a__Uak/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -459,38 +432,56 @@
    "minViews": 50000,
    "videos": [
     {
-     "id": "BQEMCDzWQGI",
-     "title": "New Trackside POV Unlocked! 👀",
-     "published": "2026-12-01T18:53:24+00:00",
+     "id": "1l_DHESJufo",
+     "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
+     "published": "2026-12-04T12:04:25+00:00",
      "channel": "FORMULA 1",
-     "views": 336649,
+     "views": 1174289,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/1l_DHESJufo/hqdefault.jpg"
+    },
+    {
+     "id": "8uRld8sRagY",
+     "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
+     "published": "2026-12-04T15:26:49+00:00",
+     "channel": "FORMULA 1",
+     "views": 1074790,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/8uRld8sRagY/hqdefault.jpg"
+    },
+    {
+     "id": "7xrubmBJ_uw",
+     "title": "The Macarena Wing Is Back! 👀",
+     "published": "2026-12-04T11:03:16+00:00",
+     "channel": "FORMULA 1",
+     "views": 381725,
      "short": true,
-     "thumb": "https://i.ytimg.com/vi/BQEMCDzWQGI/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/7xrubmBJ_uw/hqdefault.jpg"
     },
     {
      "id": "h6uY9sc_3oA",
      "title": "Weekend Warm-Up | 2026 Abu Dhabi Grand Prix",
      "published": "2026-12-03T16:45:10+00:00",
      "channel": "FORMULA 1",
-     "views": 311324,
+     "views": 362240,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/h6uY9sc_3oA/hqdefault.jpg"
     },
     {
-     "id": "eI7gaOu2Kic",
-     "title": "How Do F1 Drivers Stay Safe? | F1 Car vs Road Car | Aramco",
-     "published": "2026-12-02T17:00:25+00:00",
+     "id": "3ozR0WDaJAc",
+     "title": "Gabi Spills The Beans On The Driver Dinner",
+     "published": "2026-12-04T12:30:08+00:00",
      "channel": "FORMULA 1",
-     "views": 288752,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/eI7gaOu2Kic/hqdefault.jpg"
+     "views": 360414,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/3ozR0WDaJAc/hqdefault.jpg"
     },
     {
      "id": "d1ZpJ03Fcuc",
      "title": "Extended Highlights | 2010 Abu Dhabi Grand Prix",
      "published": "2026-12-03T19:00:19+00:00",
      "channel": "FORMULA 1",
-     "views": 271150,
+     "views": 355440,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/d1ZpJ03Fcuc/hqdefault.jpg"
     },
@@ -499,7 +490,7 @@
      "title": "Drivers Look Ahead To Race Weekend | 2026 Abu Dhabi Grand Prix",
      "published": "2026-12-03T17:32:01+00:00",
      "channel": "FORMULA 1",
-     "views": 267314,
+     "views": 314469,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ke6hJZraIz4/hqdefault.jpg"
     },
@@ -508,90 +499,54 @@
      "title": "The Drivers Summarise The Season In One Word... 💭",
      "published": "2026-12-03T17:15:03+00:00",
      "channel": "FORMULA 1",
-     "views": 193022,
+     "views": 258644,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/TchFiiZ3suo/hqdefault.jpg"
-    },
-    {
-     "id": "1l_DHESJufo",
-     "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
-     "published": "2026-12-04T12:04:25+00:00",
-     "channel": "FORMULA 1",
-     "views": 174249,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/1l_DHESJufo/hqdefault.jpg"
-    },
-    {
-     "id": "HNZ9Vp9Dde0",
-     "title": "The First Details On Alex & Lily's Wedding 🥹❤️",
-     "published": "2026-12-03T16:08:51+00:00",
-     "channel": "FORMULA 1",
-     "views": 143144,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/HNZ9Vp9Dde0/hqdefault.jpg"
     },
     {
      "id": "2MKkwa6e7t0",
      "title": "Cold, Kimi 🥶",
      "published": "2026-12-03T21:18:42+00:00",
      "channel": "FORMULA 1",
-     "views": 137399,
+     "views": 220495,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/2MKkwa6e7t0/hqdefault.jpg"
     },
     {
-     "id": "q_onvtGsFAw",
-     "title": "Fernando Alonso: High Hopes At Aston Martin | F1 Beyond The Grid Podcast",
-     "published": "2026-12-02T15:00:05+00:00",
+     "id": "HNZ9Vp9Dde0",
+     "title": "The First Details On Alex & Lily's Wedding 🥹❤️",
+     "published": "2026-12-03T16:08:51+00:00",
      "channel": "FORMULA 1",
-     "views": 122682,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/q_onvtGsFAw/hqdefault.jpg"
-    },
-    {
-     "id": "L1dPcciN-AI",
-     "title": "Alonso's Starting His Son Out Early! 🏎️😜",
-     "published": "2026-12-02T18:12:51+00:00",
-     "channel": "FORMULA 1",
-     "views": 92692,
+     "views": 189411,
      "short": true,
-     "thumb": "https://i.ytimg.com/vi/L1dPcciN-AI/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/HNZ9Vp9Dde0/hqdefault.jpg"
     },
     {
      "id": "pb4QXDMpqU8",
      "title": "Chasing The Dream | 2026 Qatar Grand Prix | F2 Behind The Scenes",
      "published": "2026-12-02T19:00:35+00:00",
      "channel": "FORMULA 1",
-     "views": 89683,
+     "views": 93067,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/pb4QXDMpqU8/hqdefault.jpg"
     },
     {
-     "id": "r-ipw4U1pXA",
-     "title": "This Eagle-Eyed Reporter Spotted Alex's Ring! 💍👀",
-     "published": "2026-12-02T19:00:08+00:00",
+     "id": "Bm_EGmWzZ08",
+     "title": "Oscar Goes Flying! 😱",
+     "published": "2026-12-04T18:30:34+00:00",
      "channel": "FORMULA 1",
-     "views": 82950,
+     "views": 72602,
      "short": true,
-     "thumb": "https://i.ytimg.com/vi/r-ipw4U1pXA/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/Bm_EGmWzZ08/hqdefault.jpg"
     },
     {
-     "id": "7xrubmBJ_uw",
-     "title": "The Macarena Wing Is Back! 👀",
-     "published": "2026-12-04T11:03:16+00:00",
+     "id": "hhaY9jBFkWI",
+     "title": "The BIGGEST Technical Updates Of The 2026 Season! | F1 TV Tech Talk",
+     "published": "2026-12-04T17:15:31+00:00",
      "channel": "FORMULA 1",
-     "views": 71682,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/7xrubmBJ_uw/hqdefault.jpg"
-    },
-    {
-     "id": "3ozR0WDaJAc",
-     "title": "Gabi Spills The Beans On The Driver Dinner",
-     "published": "2026-12-04T12:30:08+00:00",
-     "channel": "FORMULA 1",
-     "views": 61416,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/3ozR0WDaJAc/hqdefault.jpg"
+     "views": 67441,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/hhaY9jBFkWI/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -614,7 +569,7 @@
      "title": "Dropping iconic moments both in and out of the ring 😂",
      "published": "2026-11-26T12:07:09+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 255999,
+     "views": 260722,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/04zvb5wkJGk/hqdefault.jpg"
     },
@@ -623,7 +578,7 @@
      "title": "LIVE Prelims | Agit Kabayel vs Nelson Hysa | Bad Blood 🩸🇩🇪",
      "published": "2026-11-28T17:40:31+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 235932,
+     "views": 236090,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/al-BN5Qzwtg/hqdefault.jpg"
     },
@@ -632,61 +587,52 @@
      "title": "“Bam” Rodriguez vs Fernando Martinez | Full Fight | Matchroom Boxing",
      "published": "2026-11-26T22:28:44+00:00",
      "channel": "Matchroom Boxing",
-     "views": 223855,
+     "views": 228768,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ohtKtnj766A/hqdefault.jpg"
-    },
-    {
-     "id": "Xma0JxbHpXw",
-     "title": "Jaron “Boots” Ennis vs Eimantas Stanionis | Full World Title Match | Matchroom Boxing",
-     "published": "2026-11-19T01:16:42+00:00",
-     "channel": "Matchroom Boxing",
-     "views": 192512,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/Xma0JxbHpXw/hqdefault.jpg"
-    },
-    {
-     "id": "BfONWgrojHU",
-     "title": "\"The Game Plan Is Perfect!\"- Eddie Hearn On Tyson Fury Vs Anthony Joshua & Other Updates | Matchroom",
-     "published": "2026-11-27T17:15:10+00:00",
-     "channel": "Matchroom Boxing",
-     "views": 90262,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/BfONWgrojHU/hqdefault.jpg"
     },
     {
      "id": "ZqPJSLFCDvA",
      "title": "KABAYEL WINS BY SECOND-ROUND KO 🔥",
      "published": "2026-11-28T23:35:41+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 90255,
+     "views": 90689,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/ZqPJSLFCDvA/hqdefault.jpg"
+    },
+    {
+     "id": "BfONWgrojHU",
+     "title": "\"The Game Plan Is Perfect!\"- Eddie Hearn On Tyson Fury Vs Anthony Joshua & Other Updates | Matchroom",
+     "published": "2026-11-27T17:15:10+00:00",
+     "channel": "Matchroom Boxing",
+     "views": 90630,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/BfONWgrojHU/hqdefault.jpg"
     },
     {
      "id": "Ebs_jAlo7ro",
      "title": "Eddie Hearn Explains How Fury Vs Joshua Ringwalks Will Be Decided 👀",
      "published": "2026-11-27T17:13:30+00:00",
      "channel": "Matchroom Boxing",
-     "views": 70763,
+     "views": 70906,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Ebs_jAlo7ro/hqdefault.jpg"
     },
     {
-     "id": "tav7LSmGDJw",
-     "title": "DAVID BENAVIDEZ VS. MICHAL CIESLAK PRESS CONFERENCE LIVESTREAM",
-     "published": "2026-12-03T21:13:43+00:00",
+     "id": "FigzwmtLOCs",
+     "title": "ADAM AZIM VS. GABRIEL VALENZUELA PRELIMS LIVESTREAM",
+     "published": "2026-12-04T18:07:57+00:00",
      "channel": "DAZN Boxing",
-     "views": 66359,
+     "views": 64996,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/tav7LSmGDJw/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/FigzwmtLOCs/hqdefault.jpg"
     },
     {
      "id": "1p9jNcl_Ki4",
      "title": "GTA Style: Anthony Joshua Prepares For Tyson Fury In Training Camp",
      "published": "2026-11-19T08:00:30+00:00",
      "channel": "Matchroom Boxing",
-     "views": 55057,
+     "views": 55137,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/1p9jNcl_Ki4/hqdefault.jpg"
     },
@@ -695,25 +641,25 @@
      "title": "Can we expect to see more verbals between Parker & Dubois 👀",
      "published": "2026-12-03T12:39:02+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 47231,
+     "views": 50433,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/wqdBGkEAAwc/hqdefault.jpg"
     },
     {
-     "id": "5NxjWVT_aLU",
-     "title": "AND NEW! 5 CRAZY Knockouts That Won Championships | HIGHLIGHTS",
-     "published": "2026-11-23T19:00:29+00:00",
+     "id": "I-bPxQgyPzc",
+     "title": "5 Knockouts That STILL HAVE People Buzzing | HIGHLIGHTS",
+     "published": "2026-11-30T19:00:15+00:00",
      "channel": "Top Rank Boxing",
-     "views": 47085,
+     "views": 46987,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/5NxjWVT_aLU/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/I-bPxQgyPzc/hqdefault.jpg"
     },
     {
      "id": "YmSfTf7sBC8",
      "title": "Anthony Joshua Finishing Up Training Camp For Tyson Fury Fight 💨💪",
      "published": "2026-12-02T19:19:57+00:00",
      "channel": "Matchroom Boxing",
-     "views": 42219,
+     "views": 43983,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/YmSfTf7sBC8/hqdefault.jpg"
     },
@@ -722,72 +668,81 @@
      "title": "LIVE BOXING | Agit Kabayel vs Nelson Hysa | Charlie Senior vs James Chereji | Bad Blood 🩸🇩🇪",
      "published": "2026-11-28T23:30:59+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 42205,
+     "views": 42245,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/3OLNJfODY5Y/hqdefault.jpg"
-    },
-    {
-     "id": "I-bPxQgyPzc",
-     "title": "5 Knockouts That STILL HAVE People Buzzing | HIGHLIGHTS",
-     "published": "2026-11-30T19:00:15+00:00",
-     "channel": "Top Rank Boxing",
-     "views": 41402,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/I-bPxQgyPzc/hqdefault.jpg"
-    },
-    {
-     "id": "coOYK_LM0d8",
-     "title": "Conah Walker spent two years in jail - now he's on top of the world | Matchroom Boxing",
-     "published": "2026-11-25T12:15:09+00:00",
-     "channel": "Matchroom Boxing",
-     "views": 38847,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/coOYK_LM0d8/hqdefault.jpg"
     },
     {
      "id": "kRcsbj5wpVg",
      "title": "DDD is in the building... and he means BUSINESS 😤🔥",
      "published": "2026-12-03T12:39:08+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 38419,
+     "views": 40405,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/kRcsbj5wpVg/hqdefault.jpg"
+    },
+    {
+     "id": "coOYK_LM0d8",
+     "title": "Conah Walker spent two years in jail - now he's on top of the world | Matchroom Boxing",
+     "published": "2026-11-25T12:15:09+00:00",
+     "channel": "Matchroom Boxing",
+     "views": 39280,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/coOYK_LM0d8/hqdefault.jpg"
+    },
+    {
+     "id": "uYRQTMlj7LE",
+     "title": "The First Words: Dubois vs Parker",
+     "published": "2026-12-03T19:23:10+00:00",
+     "channel": "Frank Warren's Queensberry Promotions",
+     "views": 34108,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/uYRQTMlj7LE/hqdefault.jpg"
     },
     {
      "id": "T7GN8h5MaaM",
      "title": "Out to witness another historic heavyweight night ⚡️",
      "published": "2026-11-28T19:52:58+00:00",
      "channel": "Frank Warren's Queensberry Promotions",
-     "views": 31224,
+     "views": 31366,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/T7GN8h5MaaM/hqdefault.jpg"
-    },
-    {
-     "id": "Pg2MTS31H7M",
-     "title": "David Benavidez and Michal Cieslak face-off ahead of their MAIN EVENT showdown! 👊",
-     "published": "2026-12-03T21:24:31+00:00",
-     "channel": "DAZN Boxing",
-     "views": 30368,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/Pg2MTS31H7M/hqdefault.jpg"
-    },
-    {
-     "id": "mj4AQIlRap8",
-     "title": "LIVE Weigh In | Agit Kabayel vs Nelson Hysa | Bad Blood 🩸🇩🇪",
-     "published": "2026-11-27T17:28:56+00:00",
-     "channel": "Frank Warren's Queensberry Promotions",
-     "views": 27070,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/mj4AQIlRap8/hqdefault.jpg"
     },
     {
      "id": "igEFIpoMapg",
      "title": "\"MY BEST CAMP EVER!\" | Vargas Promises to Show Out After Finishing Camp",
      "published": "2026-12-02T21:00:20+00:00",
      "channel": "Top Rank Boxing",
-     "views": 27031,
+     "views": 28650,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/igEFIpoMapg/hqdefault.jpg"
+    },
+    {
+     "id": "Tj_EjRdsH2k",
+     "title": "Monster Meets Mayhem! Benavidez vs Cieslak Preview | Inside The Ring | Ep. 57",
+     "published": "2026-12-04T00:44:54+00:00",
+     "channel": "DAZN Boxing",
+     "views": 28034,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/Tj_EjRdsH2k/hqdefault.jpg"
+    },
+    {
+     "id": "mj4AQIlRap8",
+     "title": "LIVE Weigh In | Agit Kabayel vs Nelson Hysa | Bad Blood 🩸🇩🇪",
+     "published": "2026-11-27T17:28:56+00:00",
+     "channel": "Frank Warren's Queensberry Promotions",
+     "views": 27076,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/mj4AQIlRap8/hqdefault.jpg"
+    },
+    {
+     "id": "Niihvr5Ejn4",
+     "title": "The rivalry between Dubois & Parker reignites as they meet centre-stage ahead of their showdown 💥",
+     "published": "2026-12-03T14:43:14+00:00",
+     "channel": "Frank Warren's Queensberry Promotions",
+     "views": 20001,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/Niihvr5Ejn4/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -810,151 +765,115 @@
      "title": "PGA Tour Highlights | Round 1 | Hero World Challenge | 2026",
      "published": "2026-12-03T22:00:04+00:00",
      "channel": "PGA Tour",
-     "views": 637551,
+     "views": 880611,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/uaGRWkFEIek/hqdefault.jpg"
-    },
-    {
-     "id": "yzaGph4T8mE",
-     "title": "Golf is hard, even for the best in the world.",
-     "published": "2026-11-28T17:09:37+00:00",
-     "channel": "PGA Tour",
-     "views": 389906,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/yzaGph4T8mE/hqdefault.jpg"
-    },
-    {
-     "id": "7x0jkWpcHr0",
-     "title": "1986 | Celebrating the 40th Anniversary of Jack Nicklaus’ Incredible Victory at the 1986 Masters",
-     "published": "2026-04-27T18:10:26+00:00",
-     "channel": "The Masters",
-     "views": 344953,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/7x0jkWpcHr0/hqdefault.jpg"
     },
     {
      "id": "y5hGImQKp34",
      "title": "Play 3 holes with Tiger Woods ahead of his first start since 2024 🐅",
      "published": "2026-12-02T19:37:13+00:00",
      "channel": "PGA Tour",
-     "views": 342778,
+     "views": 345612,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/y5hGImQKp34/hqdefault.jpg"
     },
     {
-     "id": "0pNEXttgJf4",
-     "title": "Condensed Final Round presented by SHI | 2026 CME Group Tour Championship",
-     "published": "2026-11-22T21:07:53+00:00",
-     "channel": "LPGA",
-     "views": 299077,
+     "id": "7x0jkWpcHr0",
+     "title": "1986 | Celebrating the 40th Anniversary of Jack Nicklaus’ Incredible Victory at the 1986 Masters",
+     "published": "2026-04-27T18:10:26+00:00",
+     "channel": "The Masters",
+     "views": 345308,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/0pNEXttgJf4/hqdefault.jpg"
-    },
-    {
-     "id": "Fp7kALKG6u8",
-     "title": "Sit back and enjoy 😮‍💨",
-     "published": "2026-11-30T19:53:54+00:00",
-     "channel": "PGA Tour",
-     "views": 273697,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/Fp7kALKG6u8/hqdefault.jpg"
-    },
-    {
-     "id": "NaSM0HPQfQo",
-     "title": "Round 4 Highlights | 2027 BMW Australian PGA Championship",
-     "published": "2026-11-29T08:13:18+00:00",
-     "channel": "DP World Tour",
-     "views": 245718,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/NaSM0HPQfQo/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/7x0jkWpcHr0/hqdefault.jpg"
     },
     {
      "id": "lkx28wtCgew",
      "title": "Round 1 Highlights | 2026 Nedbank Golf Challenge in honour of Gary Player",
      "published": "2026-12-03T16:15:43+00:00",
      "channel": "DP World Tour",
-     "views": 236616,
+     "views": 306186,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/lkx28wtCgew/hqdefault.jpg"
+    },
+    {
+     "id": "0pNEXttgJf4",
+     "title": "Condensed Final Round presented by SHI | 2026 CME Group Tour Championship",
+     "published": "2026-11-22T21:07:53+00:00",
+     "channel": "LPGA",
+     "views": 299557,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/0pNEXttgJf4/hqdefault.jpg"
     },
     {
      "id": "REyin4mw8LY",
      "title": "Rory McIlroy's Incredible Second Round | Six Birdies in Seven Holes at the 2026 Masters",
      "published": "2026-07-24T16:30:29+00:00",
      "channel": "The Masters",
-     "views": 208502,
+     "views": 209048,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/REyin4mw8LY/hqdefault.jpg"
-    },
-    {
-     "id": "6fNrRzP9F90",
-     "title": "Round 1 Highlights | 2027 Capital.com Australian Open",
-     "published": "2026-12-03T07:34:57+00:00",
-     "channel": "DP World Tour",
-     "views": 179780,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/6fNrRzP9F90/hqdefault.jpg"
     },
     {
      "id": "FKkKF1QjSoY",
      "title": "Best of Tiger Woods DOMINATING Par 5s",
      "published": "2026-12-01T21:00:04+00:00",
      "channel": "PGA Tour",
-     "views": 177263,
+     "views": 189078,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/FKkKF1QjSoY/hqdefault.jpg"
     },
     {
-     "id": "JzSlh7j7ZjQ",
-     "title": "Stingers that get INCREASINGLY LOWER from 2026",
-     "published": "2026-11-29T14:00:09+00:00",
-     "channel": "PGA Tour",
-     "views": 171138,
+     "id": "6fNrRzP9F90",
+     "title": "Round 1 Highlights | 2027 Capital.com Australian Open",
+     "published": "2026-12-03T07:34:57+00:00",
+     "channel": "DP World Tour",
+     "views": 183728,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/JzSlh7j7ZjQ/hqdefault.jpg"
-    },
-    {
-     "id": "vJDm0_ZRjCA",
-     "title": "Tiger Woods talks about his 2027 playing schedule 👀",
-     "published": "2026-12-01T15:27:57+00:00",
-     "channel": "PGA Tour",
-     "views": 165733,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/vJDm0_ZRjCA/hqdefault.jpg"
-    },
-    {
-     "id": "EeU_Kri84Ws",
-     "title": "Condensed Round 3 presented by SHI | 2026 CME Group Tour Championship",
-     "published": "2026-11-21T20:42:40+00:00",
-     "channel": "LPGA",
-     "views": 141934,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/EeU_Kri84Ws/hqdefault.jpg"
-    },
-    {
-     "id": "h-mIY-NCCYs",
-     "title": "McIlroy's Masterpiece | Jim Nantz Remembers Augusta: The 2025 Masters",
-     "published": "2026-04-27T18:10:56+00:00",
-     "channel": "The Masters",
-     "views": 137865,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/h-mIY-NCCYs/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/6fNrRzP9F90/hqdefault.jpg"
     },
     {
      "id": "Nnb3-WoGgTE",
      "title": "Welcome back Tiger!",
      "published": "2026-12-03T17:51:22+00:00",
      "channel": "PGA Tour",
-     "views": 136545,
+     "views": 159771,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Nnb3-WoGgTE/hqdefault.jpg"
+    },
+    {
+     "id": "EeU_Kri84Ws",
+     "title": "Condensed Round 3 presented by SHI | 2026 CME Group Tour Championship",
+     "published": "2026-11-21T20:42:40+00:00",
+     "channel": "LPGA",
+     "views": 141998,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/EeU_Kri84Ws/hqdefault.jpg"
+    },
+    {
+     "id": "JDZd1b3OgPU",
+     "title": "Round 2 Highlights | 2027 Capital.com Australian Open",
+     "published": "2026-12-04T08:40:38+00:00",
+     "channel": "DP World Tour",
+     "views": 141388,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/JDZd1b3OgPU/hqdefault.jpg"
+    },
+    {
+     "id": "h-mIY-NCCYs",
+     "title": "McIlroy's Masterpiece | Jim Nantz Remembers Augusta: The 2025 Masters",
+     "published": "2026-04-27T18:10:56+00:00",
+     "channel": "The Masters",
+     "views": 138586,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/h-mIY-NCCYs/hqdefault.jpg"
     },
     {
      "id": "nvNHgO8Big8",
      "title": "Jeeno Thitikul Highlights | 2026 CME Group Tour Championship Final Round",
      "published": "2026-11-22T21:09:02+00:00",
      "channel": "LPGA",
-     "views": 133160,
+     "views": 133369,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/nvNHgO8Big8/hqdefault.jpg"
     },
@@ -963,27 +882,63 @@
      "title": "A VERY BAD lie in the bunker 😱",
      "published": "2026-11-29T18:00:08+00:00",
      "channel": "DP World Tour",
-     "views": 104022,
+     "views": 106386,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/bh8aQC05JlM/hqdefault.jpg"
     },
     {
-     "id": "RPzvaV78lrk",
-     "title": "Sometimes, golf is hard 😔",
-     "published": "2026-11-30T23:00:11+00:00",
+     "id": "7dHbrBRX17w",
+     "title": "Tiger can still crush it 💪",
+     "published": "2026-12-03T18:25:18+00:00",
      "channel": "PGA Tour",
-     "views": 100113,
+     "views": 101048,
      "short": true,
-     "thumb": "https://i.ytimg.com/vi/RPzvaV78lrk/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/7dHbrBRX17w/hqdefault.jpg"
     },
     {
      "id": "ZBX3xMJcx7E",
      "title": "Rory McIlroy’s Round 1 Highlights | 2027 Capital.com Australian Open",
      "published": "2026-12-03T01:37:24+00:00",
      "channel": "DP World Tour",
-     "views": 96266,
+     "views": 99480,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ZBX3xMJcx7E/hqdefault.jpg"
+    },
+    {
+     "id": "sEgHDgWmNZk",
+     "title": "An Encore Performance | The 2026 Masters",
+     "published": "2026-04-13T04:11:58+00:00",
+     "channel": "The Masters",
+     "views": 92893,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/sEgHDgWmNZk/hqdefault.jpg"
+    },
+    {
+     "id": "DJjFYb4jelo",
+     "title": "Round 2 Highlights | 2026 Nedbank Golf Challenge in honour of Gary Player",
+     "published": "2026-12-04T16:26:17+00:00",
+     "channel": "DP World Tour",
+     "views": 90351,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/DJjFYb4jelo/hqdefault.jpg"
+    },
+    {
+     "id": "TlcDRalYluQ",
+     "title": "Tiger Woods plays golf today!",
+     "published": "2026-12-03T16:32:00+00:00",
+     "channel": "PGA Tour",
+     "views": 73017,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/TlcDRalYluQ/hqdefault.jpg"
+    },
+    {
+     "id": "izXHV_9M-zc",
+     "title": "Par 3 Contest with Song Joong-ki",
+     "published": "2026-06-01T20:54:14+00:00",
+     "channel": "The Masters",
+     "views": 71712,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/izXHV_9M-zc/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -1003,61 +958,43 @@
      "title": "Roman Kopylov vs Ateba Gautier | FULL FIGHT | UFC Saudi Arabia",
      "published": "2026-12-03T17:10:02+00:00",
      "channel": "UFC",
-     "views": 352020,
+     "views": 459795,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/q61zEIMNHoY/hqdefault.jpg"
-    },
-    {
-     "id": "qGrmuT9-MoM",
-     "title": "Ian Machado Garry's Career So Far #ufcsaudiarabia",
-     "published": "2026-12-03T14:00:39+00:00",
-     "channel": "UFC",
-     "views": 148437,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/qGrmuT9-MoM/hqdefault.jpg"
-    },
-    {
-     "id": "jWowLFrsbYM",
-     "title": "Ian Machado Garry on fighting Amosov! #ufcsaudiarabia",
-     "published": "2026-12-03T21:50:24+00:00",
-     "channel": "UFC",
-     "views": 90941,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/jWowLFrsbYM/hqdefault.jpg"
-    },
-    {
-     "id": "V1ZF4sL5dgY",
-     "title": "UFC BJJ 14: Tackett vs. Wojcik | First 2 Matches",
-     "published": "2026-12-04T01:52:52+00:00",
-     "channel": "UFC",
-     "views": 77595,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/V1ZF4sL5dgY/hqdefault.jpg"
-    },
-    {
-     "id": "3zVvVM8Pv2U",
-     "title": "Power Slap 28: Singh vs. Perez Prelims | December 3rd",
-     "published": "2026-12-03T16:26:14+00:00",
-     "channel": "UFC",
-     "views": 40896,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/3zVvVM8Pv2U/hqdefault.jpg"
     },
     {
      "id": "qBuMZzRxxGk",
      "title": "Adesanya vs Kopylov!!! 🔥 #ufcsaudiarabia",
      "published": "2026-12-04T13:49:09+00:00",
      "channel": "UFC",
-     "views": 22952,
+     "views": 293209,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/qBuMZzRxxGk/hqdefault.jpg"
+    },
+    {
+     "id": "ADCt56CemAo",
+     "title": "Israel Adesanya and Ian Machado Garry 👀 #ufcsaudiarabia",
+     "published": "2026-12-04T13:47:52+00:00",
+     "channel": "UFC",
+     "views": 158338,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/ADCt56CemAo/hqdefault.jpg"
+    },
+    {
+     "id": "jWowLFrsbYM",
+     "title": "Ian Machado Garry on fighting Amosov! #ufcsaudiarabia",
+     "published": "2026-12-03T21:50:24+00:00",
+     "channel": "UFC",
+     "views": 132217,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/jWowLFrsbYM/hqdefault.jpg"
     },
     {
      "id": "Sl4nqcapjyM",
      "title": "UFC Fight Night Preview Show | Adesanya vs Kopylov",
      "published": "2026-12-04T13:45:42+00:00",
      "channel": "UFC",
-     "views": 16417,
+     "views": 130610,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Sl4nqcapjyM/hqdefault.jpg"
     },
@@ -1066,27 +1003,63 @@
      "title": "Who y’all got winning this one? #ufcsaudiarabia",
      "published": "2026-12-04T13:48:21+00:00",
      "channel": "UFC",
-     "views": 12485,
+     "views": 99938,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/-5FtCbunBi8/hqdefault.jpg"
     },
     {
-     "id": "ADCt56CemAo",
-     "title": "Israel Adesanya and Ian Machado Garry 👀 #ufcsaudiarabia",
-     "published": "2026-12-04T13:47:52+00:00",
+     "id": "npdMErdQLo8",
+     "title": "Is Yaroslav Amosov the Next UFC STAR? ⭐️",
+     "published": "2026-12-04T12:45:06+00:00",
      "channel": "UFC",
-     "views": 11893,
+     "views": 87263,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/npdMErdQLo8/hqdefault.jpg"
+    },
+    {
+     "id": "V1ZF4sL5dgY",
+     "title": "UFC BJJ 14: Tackett vs. Wojcik | First 2 Matches",
+     "published": "2026-12-04T01:52:52+00:00",
+     "channel": "UFC",
+     "views": 84575,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/V1ZF4sL5dgY/hqdefault.jpg"
+    },
+    {
+     "id": "CXDcCl7r2bQ",
+     "title": "Islam Dulatov's Career So Far #ufcsaudiarabia",
+     "published": "2026-12-04T14:00:30+00:00",
+     "channel": "UFC",
+     "views": 43741,
      "short": true,
-     "thumb": "https://i.ytimg.com/vi/ADCt56CemAo/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/CXDcCl7r2bQ/hqdefault.jpg"
+    },
+    {
+     "id": "3zVvVM8Pv2U",
+     "title": "Power Slap 28: Singh vs. Perez Prelims | December 3rd",
+     "published": "2026-12-03T16:26:14+00:00",
+     "channel": "UFC",
+     "views": 43103,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/3zVvVM8Pv2U/hqdefault.jpg"
     },
     {
      "id": "K0sb43_ESkg",
      "title": "Merry Christmas to all, and to all a good fight 🥊🎅🏼 Violent Night 2 only in theaters Dec 4.",
      "published": "2026-12-03T22:52:40+00:00",
      "channel": "UFC",
-     "views": 10368,
+     "views": 19170,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/K0sb43_ESkg/hqdefault.jpg"
+    },
+    {
+     "id": "vLz-9xWnQP4",
+     "title": "Zuffa Boxing 14: McKenna vs Aleksejevs | Pre-Show + 1st Prelim",
+     "published": "2026-12-04T14:05:57+00:00",
+     "channel": "UFC",
+     "views": 10698,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/vLz-9xWnQP4/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -1106,7 +1079,7 @@
      "title": "Life on Tour facing Roger Federer wasn't easy... 😅",
      "published": "2026-11-30T11:58:19+00:00",
      "channel": "ATP Tour",
-     "views": 489606,
+     "views": 583455,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/rnDepk2nJ0Q/hqdefault.jpg"
     },
@@ -1115,34 +1088,43 @@
      "title": "Lleyton Hewitt on top of the world 🌍",
      "published": "2026-12-01T16:07:02+00:00",
      "channel": "ATP Tour",
-     "views": 358349,
+     "views": 393861,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/xKowp6FBk5w/hqdefault.jpg"
-    },
-    {
-     "id": "jNvjVwTk7ng",
-     "title": "Carlos Alcaraz at his ruthless best 😮‍💨",
-     "published": "2026-11-28T16:35:52+00:00",
-     "channel": "ATP Tour",
-     "views": 145802,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/jNvjVwTk7ng/hqdefault.jpg"
     },
     {
      "id": "Dl8NOJKb23Y",
      "title": "Hewitt & Querrey chat it up 🎧 | Stella ATP Perfect Serve Podcast",
      "published": "2026-11-27T20:11:09+00:00",
      "channel": "ATP Tour",
-     "views": 135972,
+     "views": 159877,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Dl8NOJKb23Y/hqdefault.jpg"
+    },
+    {
+     "id": "jNvjVwTk7ng",
+     "title": "Carlos Alcaraz at his ruthless best 😮‍💨",
+     "published": "2026-11-28T16:35:52+00:00",
+     "channel": "ATP Tour",
+     "views": 146119,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/jNvjVwTk7ng/hqdefault.jpg"
+    },
+    {
+     "id": "X1_0ldh_4fY",
+     "title": "No pressure, Lleyton Hewitt 🤣",
+     "published": "2026-12-02T16:01:47+00:00",
+     "channel": "ATP Tour",
+     "views": 76187,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/X1_0ldh_4fY/hqdefault.jpg"
     },
     {
      "id": "A22o4nH6Pyo",
      "title": "The doubles performance that made history 🏆",
      "published": "2026-11-30T00:23:45+00:00",
      "channel": "ATP Tour",
-     "views": 68434,
+     "views": 68597,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/A22o4nH6Pyo/hqdefault.jpg"
     },
@@ -1151,52 +1133,43 @@
      "title": "Italy survive an EPIC Davis Cup doubles thriller! 🇮🇹",
      "published": "2026-11-27T23:52:33+00:00",
      "channel": "ATP Tour",
-     "views": 65548,
+     "views": 66097,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/IGO4unKtPIM/hqdefault.jpg"
-    },
-    {
-     "id": "X1_0ldh_4fY",
-     "title": "No pressure, Lleyton Hewitt 🤣",
-     "published": "2026-12-02T16:01:47+00:00",
-     "channel": "ATP Tour",
-     "views": 49580,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/X1_0ldh_4fY/hqdefault.jpg"
     },
     {
      "id": "hJQOHJYTz98",
      "title": "Musetti & Jodar's Incredible First Set in the Davis Cup Final 🤯",
      "published": "2026-11-29T20:21:32+00:00",
      "channel": "ATP Tour",
-     "views": 43730,
+     "views": 43974,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/hJQOHJYTz98/hqdefault.jpg"
-    },
-    {
-     "id": "RuVCgayMEz0",
-     "title": "Lorenzo Musetti is a walking highlight reel! 🥵",
-     "published": "2026-11-27T19:15:04+00:00",
-     "channel": "ATP Tour",
-     "views": 28187,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/RuVCgayMEz0/hqdefault.jpg"
     },
     {
      "id": "vLqDuFMqQh4",
      "title": "Can Zverev name all 30 ATP No. 1 Club members?",
      "published": "2026-12-01T18:26:13+00:00",
      "channel": "ATP Tour",
-     "views": 26574,
+     "views": 29064,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/vLqDuFMqQh4/hqdefault.jpg"
+    },
+    {
+     "id": "RuVCgayMEz0",
+     "title": "Lorenzo Musetti is a walking highlight reel! 🥵",
+     "published": "2026-11-27T19:15:04+00:00",
+     "channel": "ATP Tour",
+     "views": 28398,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/RuVCgayMEz0/hqdefault.jpg"
     },
     {
      "id": "gVFjHsE0fxI",
      "title": "Neal Skupski with reflexes on another level 🤯",
      "published": "2026-11-26T17:00:49+00:00",
      "channel": "ATP Tour",
-     "views": 14065,
+     "views": 14080,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/gVFjHsE0fxI/hqdefault.jpg"
     },
@@ -1205,7 +1178,7 @@
      "title": "Clinical from Jodar 👏",
      "published": "2026-11-28T15:10:35+00:00",
      "channel": "ATP Tour",
-     "views": 8162,
+     "views": 8174,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/h1YzyYc-DOc/hqdefault.jpg"
     },
@@ -1214,7 +1187,7 @@
      "title": "Moment in Time | Alexander Zverev",
      "published": "2026-12-01T16:33:19+00:00",
      "channel": "ATP Tour",
-     "views": 4894,
+     "views": 4985,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/BdU82mX8MA0/hqdefault.jpg"
     }
@@ -1236,7 +1209,7 @@
      "title": "Interrupted by a train…TWICE 🤣Throwback to this Mirra Andreeva moment in Brisbane 🚂 #WTA #tennis",
      "published": "2026-11-21T13:00:15+00:00",
      "channel": "WTA",
-     "views": 408461,
+     "views": 409178,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/PnyLerr3K4s/hqdefault.jpg"
     },
@@ -1245,7 +1218,7 @@
      "title": "Reaching New Heights 🚀 Alexandra Eala vs. Naomi Osaka 2026 Washington, DC Semifinal | WTA Full Match",
      "published": "2026-11-25T13:00:11+00:00",
      "channel": "WTA",
-     "views": 290256,
+     "views": 293162,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/YTektcFCcYQ/hqdefault.jpg"
     },
@@ -1254,34 +1227,34 @@
      "title": "Champion crowned 👑Throwback to Alex Eala’s debut title in D.C.✨ #WTA #tennis #AlexEala",
      "published": "2026-11-27T11:30:00+00:00",
      "channel": "WTA",
-     "views": 209059,
+     "views": 211488,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/060jHTJ-5bI/hqdefault.jpg"
-    },
-    {
-     "id": "_atEjI88vX8",
-     "title": "hey coach, you busy? 😅 After winning Dubai, Jessica Pegula ran to celebrate with her coach. #tennis",
-     "published": "2026-11-23T18:00:06+00:00",
-     "channel": "WTA",
-     "views": 74255,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/_atEjI88vX8/hqdefault.jpg"
     },
     {
      "id": "AHD5YemzXjA",
      "title": "The First Chinese Champion in China Open History 🏆 Zheng Qinwen vs. Mirra Andreeva | WTA Full Match",
      "published": "2026-11-30T17:50:08+00:00",
      "channel": "WTA",
-     "views": 72922,
+     "views": 74845,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/AHD5YemzXjA/hqdefault.jpg"
+    },
+    {
+     "id": "_atEjI88vX8",
+     "title": "hey coach, you busy? 😅 After winning Dubai, Jessica Pegula ran to celebrate with her coach. #tennis",
+     "published": "2026-11-23T18:00:06+00:00",
+     "channel": "WTA",
+     "views": 74287,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/_atEjI88vX8/hqdefault.jpg"
     },
     {
      "id": "YN1hzPM1EZU",
      "title": "A lot to be thankful for this year for Elena Rybakina 🤎 #WTA #ElenaRybakina",
      "published": "2026-11-24T21:09:59+00:00",
      "channel": "WTA",
-     "views": 50614,
+     "views": 50997,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/YN1hzPM1EZU/hqdefault.jpg"
     },
@@ -1290,7 +1263,7 @@
      "title": "An Impressive Performance 🤩 Leylah Fernandez vs. Talia Gibson 2026 Singapore Final | WTA Full Match",
      "published": "2026-11-27T13:00:12+00:00",
      "channel": "WTA",
-     "views": 45979,
+     "views": 46235,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/_b1IJzrGEzo/hqdefault.jpg"
     },
@@ -1299,7 +1272,7 @@
      "title": "An EPIC Comeback 🤯 Maja Chwalinska vs. Sonay Kartal 2026 Wuhan Final | WTA Full Match",
      "published": "2026-12-02T13:00:07+00:00",
      "channel": "WTA",
-     "views": 28585,
+     "views": 29550,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/3iqxagN6ALg/hqdefault.jpg"
     },
@@ -1308,25 +1281,25 @@
      "title": "An Incredible Title Defense 🤩 Iva Jovic vs. Peyton Stearns | 2026 Guadalajara Final | WTA Full Match",
      "published": "2026-11-23T18:17:31+00:00",
      "channel": "WTA",
-     "views": 27484,
+     "views": 27588,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/NygWblzFhHU/hqdefault.jpg"
     },
     {
-     "id": "aY_rcvChWnI",
-     "title": "2026 will be a season to remember 💚🏆 Mirra Andreeva starts & ends the year winning titles! #tennis",
-     "published": "2026-11-20T13:00:39+00:00",
+     "id": "lZJweVTC-zQ",
+     "title": "An Incredible Title Defense 🏆 Elena Rybakina vs. Leylah Fernandez 2026 Ningbo Final | WTA Full Match",
+     "published": "2026-12-04T13:00:07+00:00",
      "channel": "WTA",
-     "views": 23815,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/aY_rcvChWnI/hqdefault.jpg"
+     "views": 27156,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/lZJweVTC-zQ/hqdefault.jpg"
     },
     {
      "id": "FKi8WyEvSAw",
      "title": "What a moment in Memphis 🥹💚",
      "published": "2026-11-21T16:00:13+00:00",
      "channel": "WTA",
-     "views": 20728,
+     "views": 20740,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/FKi8WyEvSAw/hqdefault.jpg"
     },
@@ -1335,7 +1308,7 @@
      "title": "INCREDIBLE ‼️Rewatching one of the best rallies from 2026 on repeat 🔁 #WTA #tennis",
      "published": "2026-11-25T16:36:36+00:00",
      "channel": "WTA",
-     "views": 15345,
+     "views": 15373,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/RqmtMVkOUxw/hqdefault.jpg"
     },
@@ -1344,7 +1317,7 @@
      "title": "Monday Mood 😎 Looking back on Marta Kostyuk's famous back handspring! #tennis #sports",
      "published": "2026-11-23T12:00:18+00:00",
      "channel": "WTA",
-     "views": 13568,
+     "views": 13583,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/LnS8H02YeRM/hqdefault.jpg"
     },
@@ -1353,9 +1326,18 @@
      "title": "still watching this on repeat 😮‍💨 #tennis #sports",
      "published": "2026-11-25T17:00:20+00:00",
      "channel": "WTA",
-     "views": 9392,
+     "views": 9434,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Lokcw3SgJE0/hqdefault.jpg"
+    },
+    {
+     "id": "mIY8kgaTIn4",
+     "title": "Everything Changes | PIF x WTA",
+     "published": "2026-12-04T15:01:00+00:00",
+     "channel": "WTA",
+     "views": 3535,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/mIY8kgaTIn4/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -1375,7 +1357,7 @@
      "title": "Apex Legends | Godzilla Event",
      "published": "2026-11-05T16:00:30+00:00",
      "channel": "Apex Legends",
-     "views": 1054645,
+     "views": 1055070,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Wb3rurFvECU/hqdefault.jpg"
     },
@@ -1384,7 +1366,7 @@
      "title": "Apex Legends: Cipher Gameplay Trailer",
      "published": "2026-10-29T15:00:08+00:00",
      "channel": "Apex Legends",
-     "views": 1000209,
+     "views": 1000513,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/yQ9LVy4DR9U/hqdefault.jpg"
     },
@@ -1393,7 +1375,7 @@
      "title": "Apex Legends VS Street Fighter 6 Event",
      "published": "2026-09-15T15:00:03+00:00",
      "channel": "Apex Legends",
-     "views": 647207,
+     "views": 647252,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/33220_0t0H8/hqdefault.jpg"
     },
@@ -1402,7 +1384,7 @@
      "title": "MAJOR RANKED IMPROVEMENTS - Apex Legends  #apexlegends",
      "published": "2026-10-20T17:00:13+00:00",
      "channel": "Apex Legends",
-     "views": 231828,
+     "views": 231845,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/bj2vNoaIQXc/hqdefault.jpg"
     },
@@ -1411,16 +1393,25 @@
      "title": "Apex Legends: Blood Pact Event Trailer",
      "published": "2026-10-08T15:00:05+00:00",
      "channel": "Apex Legends",
-     "views": 199477,
+     "views": 199490,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/KR1MCtCsuNY/hqdefault.jpg"
+    },
+    {
+     "id": "FwENwfWcjFc",
+     "title": "Apex Legends: Winter Express Event Trailer",
+     "published": "2026-12-03T16:00:02+00:00",
+     "channel": "Apex Legends",
+     "views": 135127,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/FwENwfWcjFc/hqdefault.jpg"
     },
     {
      "id": "91beDJjQBqg",
      "title": "CHUN-LI 🆚 ALTER",
      "published": "2026-09-19T16:00:18+00:00",
      "channel": "Apex Legends",
-     "views": 125199,
+     "views": 125203,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/91beDJjQBqg/hqdefault.jpg"
     },
@@ -1429,25 +1420,16 @@
      "title": "High risk, game-changing rewards.",
      "published": "2026-11-02T15:00:32+00:00",
      "channel": "Apex Legends",
-     "views": 118718,
+     "views": 118731,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/UDCZ-ogxdmM/hqdefault.jpg"
-    },
-    {
-     "id": "FwENwfWcjFc",
-     "title": "Apex Legends: Winter Express Event Trailer",
-     "published": "2026-12-03T16:00:02+00:00",
-     "channel": "Apex Legends",
-     "views": 108304,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/FwENwfWcjFc/hqdefault.jpg"
     },
     {
      "id": "6B0_V9o1spA",
      "title": "TRANSMISSION: INTERCEPTED",
      "published": "2026-10-28T22:36:24+00:00",
      "channel": "Apex Legends",
-     "views": 96894,
+     "views": 96940,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/6B0_V9o1spA/hqdefault.jpg"
     },
@@ -1456,7 +1438,7 @@
      "title": "Akimbo Wingman #apexlegends",
      "published": "2026-11-03T18:00:02+00:00",
      "channel": "Apex Legends",
-     "views": 89831,
+     "views": 89863,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Aq081I5HO4k/hqdefault.jpg"
     },
@@ -1465,7 +1447,7 @@
      "title": "⬇️ ↘️ ➡️ + 👊",
      "published": "2026-09-14T17:59:47+00:00",
      "channel": "Apex Legends",
-     "views": 77335,
+     "views": 77337,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/pRnyjt_eIHQ/hqdefault.jpg"
     },
@@ -1474,7 +1456,7 @@
      "title": "Crypto's off the grid.",
      "published": "2026-11-04T17:00:37+00:00",
      "channel": "Apex Legends",
-     "views": 75011,
+     "views": 75067,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/-5aISGwDZ7w/hqdefault.jpg"
     },
@@ -1483,7 +1465,7 @@
      "title": "Big changes are landing in the Outlands for Season 31. #apexlegends",
      "published": "2026-11-01T17:47:57+00:00",
      "channel": "Apex Legends",
-     "views": 70441,
+     "views": 70452,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/UrOaeMq_h5M/hqdefault.jpg"
     },
@@ -1492,7 +1474,7 @@
      "title": "Something big is coming #apexlegends",
      "published": "2026-11-02T23:47:00+00:00",
      "channel": "Apex Legends",
-     "views": 51715,
+     "views": 51739,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/TrnKEw_E8Hw/hqdefault.jpg"
     },
@@ -1501,7 +1483,7 @@
      "title": "RYU 🆚 SPARROW",
      "published": "2026-09-18T23:22:07+00:00",
      "channel": "Apex Legends",
-     "views": 31412,
+     "views": 31414,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/UAgBVjrx_FQ/hqdefault.jpg"
     }
@@ -1523,7 +1505,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Risen Monsters & War Plans",
      "published": "2026-11-24T20:00:49+00:00",
      "channel": "Diablo",
-     "views": 69115,
+     "views": 69190,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/H_iYhLJ5c3M/hqdefault.jpg"
     },
@@ -1532,25 +1514,16 @@
      "title": "Diablo IV Developer Update Livestream | November 2026",
      "published": "2026-11-24T19:35:38+00:00",
      "channel": "Diablo",
-     "views": 60259,
+     "views": 60315,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/zhsLeug_ooo/hqdefault.jpg"
-    },
-    {
-     "id": "ZewePNZQvOA",
-     "title": "Diablo IV | Season of Hell’s Legacy | Your Prime Evil - Baal",
-     "published": "2026-10-09T17:00:37+00:00",
-     "channel": "Diablo",
-     "views": 42199,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/ZewePNZQvOA/hqdefault.jpg"
     },
     {
      "id": "igVBkotAWFo",
      "title": "Diablo IV: Season of Tyrael’s Gambit | Class Balance Updates",
      "published": "2026-11-25T20:29:43+00:00",
      "channel": "Diablo",
-     "views": 32791,
+     "views": 32829,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/igVBkotAWFo/hqdefault.jpg"
     },
@@ -1559,7 +1532,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Horadric Items & Reapers",
      "published": "2026-11-25T19:00:46+00:00",
      "channel": "Diablo",
-     "views": 32708,
+     "views": 32736,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/DNKk02v6bUs/hqdefault.jpg"
     },
@@ -1568,25 +1541,16 @@
      "title": "Diablo IV | Season of Hell’s Legacy | Waking Nightmares Weather Report",
      "published": "2026-10-23T19:07:15+00:00",
      "channel": "Diablo",
-     "views": 31061,
+     "views": 31062,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/itc_PBUy5yw/hqdefault.jpg"
-    },
-    {
-     "id": "r30BZudKNwU",
-     "title": "Diablo IV | Season of Hell’s Legacy | Daily Affirmations",
-     "published": "2026-10-19T18:06:18+00:00",
-     "channel": "Diablo",
-     "views": 27400,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/r30BZudKNwU/hqdefault.jpg"
     },
     {
      "id": "5ndP8dbvDbM",
      "title": "Diablo IV: Season of Hell’s Legacy | Emotional Damage",
      "published": "2026-11-19T18:00:21+00:00",
      "channel": "Diablo",
-     "views": 24786,
+     "views": 24788,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/5ndP8dbvDbM/hqdefault.jpg"
     },
@@ -1595,7 +1559,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Quality of Life Updates",
      "published": "2026-11-25T20:00:41+00:00",
      "channel": "Diablo",
-     "views": 20873,
+     "views": 20919,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/cmbIS1WETcA/hqdefault.jpg"
     },
@@ -1604,7 +1568,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Tyrael’s Boons",
      "published": "2026-11-24T20:56:11+00:00",
      "channel": "Diablo",
-     "views": 19905,
+     "views": 19934,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/-4d7KimrfoY/hqdefault.jpg"
     },
@@ -1613,7 +1577,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Live Now",
      "published": "2026-12-01T18:01:31+00:00",
      "channel": "Diablo",
-     "views": 16816,
+     "views": 17143,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/fdtYamtP9hg/hqdefault.jpg"
     },
@@ -1622,7 +1586,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Live Now",
      "published": "2026-12-01T18:01:40+00:00",
      "channel": "Diablo",
-     "views": 13858,
+     "views": 14156,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/FfQqqtpsMVQ/hqdefault.jpg"
     },
@@ -1631,7 +1595,7 @@
      "title": "Diablo IV: Season of Tyrael’s Gambit | Death Montage",
      "published": "2026-12-02T21:30:44+00:00",
      "channel": "Diablo",
-     "views": 10061,
+     "views": 11953,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/b_wQPkV8WnE/hqdefault.jpg"
     }
@@ -1654,7 +1618,7 @@
      "title": "[EN] The International 2026 - Grand Finals Day",
      "published": "2026-08-23T15:36:16+00:00",
      "channel": "dota2",
-     "views": 3951306,
+     "views": 3951674,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/GMbjTK8UVks/hqdefault.jpg"
     },
@@ -1663,7 +1627,7 @@
      "title": "[RU] The International 2026 - День гранд-финала",
      "published": "2026-08-23T14:36:24+00:00",
      "channel": "dota2",
-     "views": 877090,
+     "views": 877195,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/JHCLQvjnm3E/hqdefault.jpg"
     },
@@ -1672,7 +1636,7 @@
      "title": "[ES] TEAM VISION vs Team Spirit - Game 5 - The International 2026 - Gran Final",
      "published": "2026-08-23T15:50:01+00:00",
      "channel": "dota2",
-     "views": 689641,
+     "views": 689832,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/EG_nO53F7o8/hqdefault.jpg"
     },
@@ -1681,7 +1645,7 @@
      "title": "[ES] The International 2026 - Gran Final Día",
      "published": "2026-08-23T14:38:22+00:00",
      "channel": "dota2",
-     "views": 667758,
+     "views": 667771,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/aHQX_XwTpUo/hqdefault.jpg"
     },
@@ -1699,7 +1663,7 @@
      "title": "[RU] TEAM VISION vs Team Spirit - Игра 5 - The International 2026 - Гранд-финал",
      "published": "2026-08-23T14:53:44+00:00",
      "channel": "dota2",
-     "views": 317514,
+     "views": 318104,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/5wHWntVPXhg/hqdefault.jpg"
     },
@@ -1708,7 +1672,7 @@
      "title": "[EN] TEAM VISION vs Team Spirit - Game 5 - The International 2026 - Grand Final",
      "published": "2026-08-23T14:43:44+00:00",
      "channel": "dota2",
-     "views": 233011,
+     "views": 233249,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/o3W28o7jLYo/hqdefault.jpg"
     },
@@ -1717,7 +1681,7 @@
      "title": "Dota Short Film Contest: \"Ten Years\" - The International 2026",
      "published": "2026-08-23T15:06:21+00:00",
      "channel": "dota2",
-     "views": 199583,
+     "views": 199641,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/wwisvdIu3Nc/hqdefault.jpg"
     },
@@ -1735,7 +1699,7 @@
      "title": "[CN] 决赛日 - 2026国际邀请赛",
      "published": "2026-08-23T14:32:09+00:00",
      "channel": "dota2",
-     "views": 90168,
+     "views": 90186,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/R_CNaxVUMKo/hqdefault.jpg"
     },
@@ -1744,7 +1708,7 @@
      "title": "Dove's Ascension",
      "published": "2026-08-23T14:14:26+00:00",
      "channel": "dota2",
-     "views": 64867,
+     "views": 64871,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/MVcwatlFzS8/hqdefault.jpg"
     },
@@ -1753,7 +1717,7 @@
      "title": "[EN] TEAM VISION vs Team Spirit - Game 4 - The International 2026 - Grand Final",
      "published": "2026-08-23T12:59:14+00:00",
      "channel": "dota2",
-     "views": 60005,
+     "views": 60036,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1m1bQLxePNY/hqdefault.jpg"
     },
@@ -1762,7 +1726,7 @@
      "title": "Dark Carnival - Cosmic Chaos",
      "published": "2026-12-03T01:46:13+00:00",
      "channel": "dota2",
-     "views": 34193,
+     "views": 39095,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/MeuU7TQz1dU/hqdefault.jpg"
     },
@@ -1771,7 +1735,7 @@
      "title": "Suzhou Embroidery - The International 2026",
      "published": "2026-08-23T14:18:08+00:00",
      "channel": "dota2",
-     "views": 14407,
+     "views": 14409,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/YJdSFcJSjL4/hqdefault.jpg"
     },
@@ -1789,7 +1753,7 @@
      "title": "[CN] TEAM VISION vs Team Spirit - 第5局 - 2026年DOTA2国际邀请赛 - 总决赛",
      "published": "2026-08-23T14:20:43+00:00",
      "channel": "dota2",
-     "views": 10346,
+     "views": 10352,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/-Bd9lQEE3-I/hqdefault.jpg"
     }
@@ -1811,7 +1775,7 @@
      "title": "CRISIS CORE –FINAL FANTASY VII– REUNION | Now available on Nintendo Switch 2",
      "published": "2026-09-09T15:14:15+00:00",
      "channel": "FINAL FANTASY",
-     "views": 1148442,
+     "views": 1148455,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Af6f-KvBwLU/hqdefault.jpg"
     },
@@ -1820,7 +1784,7 @@
      "title": "FINAL FANTASY RESONANCE | Tokyo Game Show Trailer",
      "published": "2026-09-17T01:00:06+00:00",
      "channel": "FINAL FANTASY",
-     "views": 342182,
+     "views": 342262,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/mkmhfUQPQss/hqdefault.jpg"
     },
@@ -1829,7 +1793,7 @@
      "title": "FINAL FANTASY RESONANCE | Vision – Clive",
      "published": "2026-09-10T14:58:04+00:00",
      "channel": "FINAL FANTASY",
-     "views": 293927,
+     "views": 293967,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/My-oWOBZLfw/hqdefault.jpg"
     },
@@ -1838,7 +1802,7 @@
      "title": "FINAL FANTASY RESONANCE | Vision – Cecil",
      "published": "2026-09-25T14:58:31+00:00",
      "channel": "FINAL FANTASY",
-     "views": 238982,
+     "views": 239339,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/r9fbugErjp0/hqdefault.jpg"
     },
@@ -1847,7 +1811,7 @@
      "title": "FINAL FANTASY RESONANCE | Vision – Squall",
      "published": "2026-09-08T14:58:35+00:00",
      "channel": "FINAL FANTASY",
-     "views": 171874,
+     "views": 171903,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/KU4Zm-UdE7w/hqdefault.jpg"
     },
@@ -1856,7 +1820,7 @@
      "title": "FINAL FANTASY RESONANCE - Launch Trailer",
      "published": "2026-10-22T13:00:12+00:00",
      "channel": "FINAL FANTASY",
-     "views": 162374,
+     "views": 162675,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/xpxi0MEVsus/hqdefault.jpg"
     },
@@ -1865,7 +1829,7 @@
      "title": "Are you ready for Final Fantasy VII Revelation?",
      "published": "2026-09-18T17:00:26+00:00",
      "channel": "FINAL FANTASY",
-     "views": 111851,
+     "views": 111901,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/sAxUJ1gNLU0/hqdefault.jpg"
     },
@@ -1874,7 +1838,7 @@
      "title": "FINAL FANTASY RESONANCE | Vision – Zidane",
      "published": "2026-09-23T14:58:34+00:00",
      "channel": "FINAL FANTASY",
-     "views": 100926,
+     "views": 100975,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/D8Uvlla9mEE/hqdefault.jpg"
     },
@@ -1883,7 +1847,7 @@
      "title": "FINAL FANTASY RESONANCE | Vision – Terra",
      "published": "2026-09-21T14:58:01+00:00",
      "channel": "FINAL FANTASY",
-     "views": 79709,
+     "views": 79733,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/FWtNgBjPkCY/hqdefault.jpg"
     },
@@ -1892,7 +1856,7 @@
      "title": "Special message from Keisuke Nakashima | FINAL FANTASY RESONANCE",
      "published": "2026-10-22T16:00:06+00:00",
      "channel": "FINAL FANTASY",
-     "views": 66202,
+     "views": 66211,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/_3DfcF6ZewA/hqdefault.jpg"
     },
@@ -1901,7 +1865,7 @@
      "title": "Special message from Keisuke Nakashima | FINAL FANTASY RESONANCE",
      "published": "2026-10-22T16:00:28+00:00",
      "channel": "FINAL FANTASY",
-     "views": 63458,
+     "views": 63461,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Cf5q1yNRxyc/hqdefault.jpg"
     },
@@ -1910,7 +1874,7 @@
      "title": "FINAL FANTASY VII EVER CRISIS | Final Trailer",
      "published": "2026-10-07T06:00:00+00:00",
      "channel": "FINAL FANTASY",
-     "views": 60260,
+     "views": 60298,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/0q9IVcbnEjQ/hqdefault.jpg"
     },
@@ -1919,7 +1883,7 @@
      "title": "FINAL FANTASY RESONANCE - Gilgamesh Video",
      "published": "2026-09-15T15:00:24+00:00",
      "channel": "FINAL FANTASY",
-     "views": 57727,
+     "views": 57730,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/12Q_WmBFubg/hqdefault.jpg"
     },
@@ -1928,7 +1892,7 @@
      "title": "FINAL FANTASY RESONANCE - Accolades Trailer",
      "published": "2026-10-28T17:00:11+00:00",
      "channel": "FINAL FANTASY",
-     "views": 54802,
+     "views": 54833,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/DdMf3OLYrwk/hqdefault.jpg"
     },
@@ -1937,7 +1901,7 @@
      "title": "Are you ready for Final Fantasy VII Revelation?",
      "published": "2026-09-18T17:00:22+00:00",
      "channel": "FINAL FANTASY",
-     "views": 10588,
+     "views": 10589,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Kdq6YIQgri4/hqdefault.jpg"
     }
@@ -1959,7 +1923,7 @@
      "title": "Daydream Destinations | Official Season Trailer | Pokémon GO",
      "published": "2026-11-24T14:00:24+00:00",
      "channel": "Pokémon GO",
-     "views": 112389,
+     "views": 112708,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/fEisL6M9JfA/hqdefault.jpg"
     },
@@ -1968,7 +1932,7 @@
      "title": "A new Season is coming to Pokémon GO!",
      "published": "2026-11-23T14:00:32+00:00",
      "channel": "Pokémon GO",
-     "views": 99906,
+     "views": 99973,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/yCcAlsNx9yQ/hqdefault.jpg"
     },
@@ -1977,7 +1941,7 @@
      "title": "The countdown to Pokémon #GOWildArea: Global is on! 🥳",
      "published": "2026-11-13T23:04:27+00:00",
      "channel": "Pokémon GO",
-     "views": 86845,
+     "views": 86878,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/wcP_VbPJzO4/hqdefault.jpg"
     },
@@ -1986,7 +1950,7 @@
      "title": "👀 #PokemonGO",
      "published": "2026-11-24T00:00:31+00:00",
      "channel": "Pokémon GO",
-     "views": 56800,
+     "views": 57044,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/iHSr20xaqYg/hqdefault.jpg"
     },
@@ -1995,7 +1959,7 @@
      "title": "Pokémon GO Wild Area 2026 Global Challenge",
      "published": "2026-11-10T14:01:26+00:00",
      "channel": "Pokémon GO",
-     "views": 41672,
+     "views": 41690,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/aREvVOISLJY/hqdefault.jpg"
     },
@@ -2004,7 +1968,7 @@
      "title": "Mission complete. Code unlocked.  #GOWildArea",
      "published": "2026-11-14T19:21:09+00:00",
      "channel": "Pokémon GO",
-     "views": 41003,
+     "views": 41032,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/b6F2adtlPVs/hqdefault.jpg"
     },
@@ -2013,7 +1977,7 @@
      "title": "Which Dragon-type Pokémon are your favorite? #GOWildArea",
      "published": "2026-11-15T23:30:28+00:00",
      "channel": "Pokémon GO",
-     "views": 38671,
+     "views": 38735,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/wL4NOL8-s0A/hqdefault.jpg"
     },
@@ -2022,7 +1986,7 @@
      "title": "Steel-type Pokémon ⚙️ #GOWildArea",
      "published": "2026-11-14T22:30:38+00:00",
      "channel": "Pokémon GO",
-     "views": 36818,
+     "views": 36855,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/2IBVKR89HWg/hqdefault.jpg"
     },
@@ -2031,7 +1995,7 @@
      "title": "Let us know in the comments which Dragon-type Pokémon are your favorite! #GOWildArea",
      "published": "2026-11-15T20:25:12+00:00",
      "channel": "Pokémon GO",
-     "views": 36397,
+     "views": 36433,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/EQMfalS08-k/hqdefault.jpg"
     },
@@ -2040,7 +2004,7 @@
      "title": "👀 #PokemonGO",
      "published": "2026-11-24T00:00:08+00:00",
      "channel": "Pokémon GO",
-     "views": 31922,
+     "views": 31993,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/5P5Okt33Dlg/hqdefault.jpg"
     },
@@ -2049,7 +2013,7 @@
      "title": "A new Season is coming to Pokémon GO!",
      "published": "2026-11-23T14:00:10+00:00",
      "channel": "Pokémon GO",
-     "views": 31294,
+     "views": 31406,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/kblbv9ewBP4/hqdefault.jpg"
     }
@@ -2071,7 +2035,7 @@
      "title": "Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations | Galcremie Debut Reveal",
      "published": "2026-12-02T14:08:58+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 386206,
+     "views": 425775,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/4d3AfrC_BmA/hqdefault.jpg"
     },
@@ -2080,7 +2044,7 @@
      "title": "VGC Day 2 | 2027 Stuttgart Pokémon Regional Championships",
      "published": "2026-11-29T17:06:42+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 197861,
+     "views": 198398,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Jc4obO596C0/hqdefault.jpg"
     },
@@ -2089,7 +2053,7 @@
      "title": "Pokémon TCG Pocket: Legend of the Silver Ocean 🌊 | Official Trailer",
      "published": "2026-12-02T12:05:33+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 168151,
+     "views": 198227,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hxg7abGateQ/hqdefault.jpg"
     },
@@ -2098,7 +2062,7 @@
      "title": "TCG Day 2 | 2027 Stuttgart Pokémon Regional Championships",
      "published": "2026-11-29T19:27:38+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 167274,
+     "views": 167598,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/59x5jVcbm7c/hqdefault.jpg"
     },
@@ -2107,7 +2071,7 @@
      "title": "[UK] Pokémon Pokopia Expansion Pass—Part 2: Dazzling Decorations",
      "published": "2026-12-02T14:09:02+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 116680,
+     "views": 131246,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/n8BFwn3NiPY/hqdefault.jpg"
     },
@@ -2116,7 +2080,7 @@
      "title": "GO Day 2 | 2027 Stuttgart Pokémon Regional Championships",
      "published": "2026-11-29T15:41:56+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 56457,
+     "views": 56584,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/4RdQ5B5VuKo/hqdefault.jpg"
     },
@@ -2125,27 +2089,27 @@
      "title": "[UK] Pokémon TCG Pocket: Legend of the Silver Ocean 🌊 | Official Trailer",
      "published": "2026-12-02T12:02:10+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 30930,
+     "views": 31878,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/mn8pYqJkGyo/hqdefault.jpg"
-    },
-    {
-     "id": "YJ-sEvE1wj8",
-     "title": "Gholdengo could make fetch happen",
-     "published": "2026-12-03T19:00:35+00:00",
-     "channel": "The Official Pokémon YouTube channel",
-     "views": 5224,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/YJ-sEvE1wj8/hqdefault.jpg"
     },
     {
      "id": "ix_-iqQkFAE",
      "title": "Ash vs. Drake! | Pokémon: The Johto Journeys | Official Clip",
      "published": "2026-12-04T10:59:48+00:00",
      "channel": "The Official Pokémon YouTube channel",
-     "views": 938,
+     "views": 19255,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ix_-iqQkFAE/hqdefault.jpg"
+    },
+    {
+     "id": "YJ-sEvE1wj8",
+     "title": "Gholdengo could make fetch happen",
+     "published": "2026-12-03T19:00:35+00:00",
+     "channel": "The Official Pokémon YouTube channel",
+     "views": 6506,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/YJ-sEvE1wj8/hqdefault.jpg"
     },
     {
      "id": "uOQ4tu8MQ1Y",
@@ -2175,7 +2139,7 @@
      "title": "Grand Theft Auto VI Launch Trailer",
      "published": "2026-10-15T13:00:26+00:00",
      "channel": "Rockstar Games",
-     "views": 89381159,
+     "views": 89446022,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/rz1B4B2yBZY/hqdefault.jpg"
     },
@@ -2184,7 +2148,7 @@
      "title": "Grand Theft Auto VI: An Extended Look",
      "published": "2026-08-28T01:00:48+00:00",
      "channel": "Rockstar Games",
-     "views": 40451563,
+     "views": 40467353,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/tJbzMqJGH4k/hqdefault.jpg"
     },
@@ -2193,7 +2157,7 @@
      "title": "Grand Theft Auto VI: Out Now",
      "published": "2026-11-10T13:55:06+00:00",
      "channel": "Rockstar Games",
-     "views": 22080996,
+     "views": 22114844,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/_yl5ELcmugI/hqdefault.jpg"
     },
@@ -2202,7 +2166,7 @@
      "title": "Grand Theft Auto VI: Pre-Load Now",
      "published": "2026-11-10T13:55:42+00:00",
      "channel": "Rockstar Games",
-     "views": 19748427,
+     "views": 19768382,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/TIPlpDAsfWo/hqdefault.jpg"
     },
@@ -2211,7 +2175,7 @@
      "title": "Grand Theft Auto VI Now Available",
      "published": "2026-11-19T13:59:56+00:00",
      "channel": "Rockstar Games",
-     "views": 18479763,
+     "views": 18631333,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/T95WGWkx7P0/hqdefault.jpg"
     },
@@ -2220,7 +2184,7 @@
      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
      "published": "2026-08-28T01:01:30+00:00",
      "channel": "Rockstar Games",
-     "views": 12453697,
+     "views": 12457877,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/MJOrsRRa9GM/hqdefault.jpg"
     },
@@ -2229,7 +2193,7 @@
      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
      "published": "2026-08-28T01:01:28+00:00",
      "channel": "Rockstar Games",
-     "views": 5127260,
+     "views": 5128975,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/53C6gUqRpK4/hqdefault.jpg"
     },
@@ -2238,7 +2202,7 @@
      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
      "published": "2026-08-28T01:01:24+00:00",
      "channel": "Rockstar Games",
-     "views": 4662788,
+     "views": 4664883,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/mAfR_ybf5WM/hqdefault.jpg"
     },
@@ -2247,7 +2211,7 @@
      "title": "Grand Theft Auto VI: An Extended Look Coming August 27",
      "published": "2026-08-06T12:09:13+00:00",
      "channel": "Rockstar Games",
-     "views": 4230519,
+     "views": 4230834,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/YmzCydc4qOk/hqdefault.jpg"
     },
@@ -2256,7 +2220,7 @@
      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
      "published": "2026-08-28T01:01:18+00:00",
      "channel": "Rockstar Games",
-     "views": 3385881,
+     "views": 3386851,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/GVTE_MuInQg/hqdefault.jpg"
     },
@@ -2265,7 +2229,7 @@
      "title": "Grand Theft Auto VI Launch Trailer",
      "published": "2026-10-15T13:00:04+00:00",
      "channel": "Rockstar Games",
-     "views": 3337428,
+     "views": 3341570,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/icy-lhqJhMQ/hqdefault.jpg"
     },
@@ -2274,7 +2238,7 @@
      "title": "Grand Theft Auto VI: The Festival",
      "published": "2026-11-10T12:59:01+00:00",
      "channel": "Rockstar Games",
-     "views": 2735405,
+     "views": 2742885,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/AvBcfBrBl60/hqdefault.jpg"
     },
@@ -2283,7 +2247,7 @@
      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
      "published": "2026-08-28T01:01:21+00:00",
      "channel": "Rockstar Games",
-     "views": 1767601,
+     "views": 1768027,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/L-9NI3mHZVo/hqdefault.jpg"
     },
@@ -2292,7 +2256,7 @@
      "title": "FINAL FANTASY RESONANCE - Launch Trailer",
      "published": "2026-10-22T13:00:40+00:00",
      "channel": "Square Enix",
-     "views": 1626924,
+     "views": 1626933,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/DaBVsTL8TNE/hqdefault.jpg"
     },
@@ -2301,7 +2265,7 @@
      "title": "A Night in Vice City",
      "published": "2026-11-09T20:59:12+00:00",
      "channel": "Rockstar Games",
-     "views": 1543663,
+     "views": 1548306,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Rj2Jnbt-5p4/hqdefault.jpg"
     },
@@ -2310,7 +2274,7 @@
      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
      "published": "2026-08-28T01:01:15+00:00",
      "channel": "Rockstar Games",
-     "views": 1138063,
+     "views": 1138499,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Xzxv75FjMJk/hqdefault.jpg"
     },
@@ -2319,7 +2283,7 @@
      "title": "FINAL FANTASY RESONANCE - Accolades Trailer",
      "published": "2026-10-28T17:00:19+00:00",
      "channel": "Square Enix",
-     "views": 522599,
+     "views": 523018,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/8vq0or_lqE4/hqdefault.jpg"
     },
@@ -2328,7 +2292,7 @@
      "title": "FINAL FANTASY VII EVER CRISIS | Final Trailer",
      "published": "2026-10-07T06:00:38+00:00",
      "channel": "Square Enix",
-     "views": 177462,
+     "views": 178144,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/uA1rHCKIkI8/hqdefault.jpg"
     }
@@ -2354,52 +2318,61 @@
      "title": "Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2",
      "published": "2026-12-01T14:00:09+00:00",
      "channel": "Nintendo of America",
-     "views": 2462932,
+     "views": 2487486,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/o0PrjF7u8ow/hqdefault.jpg"
     },
     {
-     "id": "Pn0MuiE7YDQ",
-     "title": "Mario Kart World – Ver. 1.9.0 Update Available Now – Nintendo Switch 2",
-     "published": "2026-11-25T01:00:34+00:00",
-     "channel": "Nintendo of America",
-     "views": 1228648,
+     "id": "jHyhsnjXM08",
+     "title": "Marvel's Iron Man - Reveal Trailer | PS5 Games",
+     "published": "2026-12-04T16:15:24+00:00",
+     "channel": "PlayStation",
+     "views": 989038,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/Pn0MuiE7YDQ/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/jHyhsnjXM08/hqdefault.jpg"
     },
     {
      "id": "2ohfoM2k4dI",
      "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition – Overview Trailer",
      "published": "2026-11-26T01:01:10+00:00",
      "channel": "Nintendo of America",
-     "views": 550274,
+     "views": 551664,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/2ohfoM2k4dI/hqdefault.jpg"
-    },
-    {
-     "id": "aV8X7e4I-qw",
-     "title": "How To Unlock The Alien Questline in GTA 6",
-     "published": "2026-11-25T22:00:31+00:00",
-     "channel": "GameSpot",
-     "views": 375135,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/aV8X7e4I-qw/hqdefault.jpg"
     },
     {
      "id": "deRSjAu9Ouw",
      "title": "Marvel’s Iron Man | Official Gameplay Reveal Trailer",
      "published": "2026-12-03T16:09:12+00:00",
      "channel": "GameSpot",
-     "views": 351134,
+     "views": 372629,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/deRSjAu9Ouw/hqdefault.jpg"
+    },
+    {
+     "id": "KvvBXiOnzts",
+     "title": "Marvel's Wolverine - Game Update (Dec 2026) Trailer | PS5 Games",
+     "published": "2026-12-04T16:00:18+00:00",
+     "channel": "PlayStation",
+     "views": 321499,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/KvvBXiOnzts/hqdefault.jpg"
+    },
+    {
+     "id": "8-Nl5If_2tI",
+     "title": "Eriksholm: The Stolen Dream – Launch Trailer – Nintendo Switch 2",
+     "published": "2026-12-03T20:00:19+00:00",
+     "channel": "Nintendo of America",
+     "views": 313131,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/8-Nl5If_2tI/hqdefault.jpg"
     },
     {
      "id": "k1EhsKPpG8c",
      "title": "Make a wish.",
      "published": "2026-11-30T23:00:23+00:00",
      "channel": "Nintendo of America",
-     "views": 279636,
+     "views": 297716,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/k1EhsKPpG8c/hqdefault.jpg"
     },
@@ -2408,36 +2381,45 @@
      "title": "KuloNiku: Bowl Up! – Launch Trailer – Nintendo Switch 2",
      "published": "2026-11-25T20:00:29+00:00",
      "channel": "Nintendo of America",
-     "views": 269450,
+     "views": 271268,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/MiE6-XaL8Hw/hqdefault.jpg"
-    },
-    {
-     "id": "8-Nl5If_2tI",
-     "title": "Eriksholm: The Stolen Dream – Launch Trailer – Nintendo Switch 2",
-     "published": "2026-12-03T20:00:19+00:00",
-     "channel": "Nintendo of America",
-     "views": 195517,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/8-Nl5If_2tI/hqdefault.jpg"
     },
     {
      "id": "c38Opkxzqvc",
      "title": "I Was Wrong About GTA 6",
      "published": "2026-11-27T14:00:23+00:00",
      "channel": "GameSpot",
-     "views": 159751,
+     "views": 160011,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/c38Opkxzqvc/hqdefault.jpg"
+    },
+    {
+     "id": "o5qNGbtQj7w",
+     "title": "Marvel's Wolverine - Official December 2026 Game Update Trailer",
+     "published": "2026-12-04T16:19:52+00:00",
+     "channel": "IGN",
+     "views": 137491,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/o5qNGbtQj7w/hqdefault.jpg"
     },
     {
      "id": "O_C2DgDlC90",
      "title": "Absolutely ZONKED out after that meal.",
      "published": "2026-11-26T23:00:29+00:00",
      "channel": "Nintendo of America",
-     "views": 113469,
+     "views": 114321,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/O_C2DgDlC90/hqdefault.jpg"
+    },
+    {
+     "id": "khTy4HHdH7A",
+     "title": "Rayman Legends Retold – Launch Trailer – Nintendo Switch 2",
+     "published": "2026-12-03T18:00:24+00:00",
+     "channel": "Nintendo of America",
+     "views": 104490,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/khTy4HHdH7A/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -2467,7 +2449,7 @@
      "title": "Kendrick Lamar - luther (Official Audio)",
      "published": "2024-11-22T17:08:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 187983680,
+     "views": 188032825,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/HfWLgELllZs/hqdefault.jpg"
     },
@@ -2476,7 +2458,7 @@
      "title": "Kendrick Lamar - tv off (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 163437574,
+     "views": 163465662,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/U8F5G5wR1mk/hqdefault.jpg"
     },
@@ -2485,7 +2467,7 @@
      "title": "squabble up",
      "published": "2024-11-25T18:07:36+00:00",
      "channel": "Kendrick Lamar",
-     "views": 77906403,
+     "views": 77912176,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/fuV4yQWdn_4/hqdefault.jpg"
     },
@@ -2494,7 +2476,7 @@
      "title": "Kendrick Lamar, SZA - luther",
      "published": "2025-04-11T16:01:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 70824583,
+     "views": 70846968,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/sNY_2TEmzho/hqdefault.jpg"
     },
@@ -2503,7 +2485,7 @@
      "title": "Kendrick Lamar - peekaboo (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 60355665,
+     "views": 60367511,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/cbHkzwa0QmM/hqdefault.jpg"
     },
@@ -2512,7 +2494,7 @@
      "title": "Sabrina Carpenter - House Tour (Official Video)",
      "published": "2026-04-06T15:00:06+00:00",
      "channel": "Sabrina Carpenter",
-     "views": 44354311,
+     "views": 44397653,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/KWoTyfPsqbE/hqdefault.jpg"
     },
@@ -2521,34 +2503,34 @@
      "title": "Taylor Swift - I Knew It, I Knew You (from Toy Story 5)",
      "published": "2026-06-07T19:00:36+00:00",
      "channel": "Taylor Swift",
-     "views": 36848129,
+     "views": 36890572,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hDU4GB1PTxc/hqdefault.jpg"
-    },
-    {
-     "id": "YwUQ_5iV9pY",
-     "title": "Kendrick Lamar - wacced out murals (Official Audio)",
-     "published": "2024-11-22T17:08:31+00:00",
-     "channel": "Kendrick Lamar",
-     "views": 35488064,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/YwUQ_5iV9pY/hqdefault.jpg"
     },
     {
      "id": "hX9S94XsySk",
      "title": "The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)",
      "published": "2026-11-12T16:00:33+00:00",
      "channel": "The Weeknd",
-     "views": 35303409,
+     "views": 35638559,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hX9S94XsySk/hqdefault.jpg"
+    },
+    {
+     "id": "YwUQ_5iV9pY",
+     "title": "Kendrick Lamar - wacced out murals (Official Audio)",
+     "published": "2024-11-22T17:08:31+00:00",
+     "channel": "Kendrick Lamar",
+     "views": 35492897,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/YwUQ_5iV9pY/hqdefault.jpg"
     },
     {
      "id": "c0Y4PqvDvqc",
      "title": "Taylor Swift - The Life of a Showgirl: The Encore STATION",
      "published": "2026-09-24T23:35:13+00:00",
      "channel": "Taylor Swift",
-     "views": 34842607,
+     "views": 34875342,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/c0Y4PqvDvqc/hqdefault.jpg"
     },
@@ -2557,7 +2539,7 @@
      "title": "Taylor Swift - Patient Zero (Official Music Video)",
      "published": "2026-09-29T22:00:19+00:00",
      "channel": "Taylor Swift",
-     "views": 33701579,
+     "views": 33803069,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/mw3kSNIxjqo/hqdefault.jpg"
     },
@@ -2566,7 +2548,7 @@
      "title": "SZA - Crybaby (Official Audio)",
      "published": "2024-12-20T20:00:34+00:00",
      "channel": "SZA",
-     "views": 31228328,
+     "views": 31242123,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/xuZDP6uSD-Q/hqdefault.jpg"
     },
@@ -2575,7 +2557,7 @@
      "title": "Bruno Mars - Dance With Me [Official Music Video]",
      "published": "2026-10-01T16:00:04+00:00",
      "channel": "Bruno Mars",
-     "views": 24048650,
+     "views": 24095073,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1l7wbZmdtys/hqdefault.jpg"
     },
@@ -2584,7 +2566,7 @@
      "title": "SZA - BMF (Official Audio)",
      "published": "2024-12-20T20:00:20+00:00",
      "channel": "SZA",
-     "views": 22646498,
+     "views": 22650571,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hWjwNgiLMgA/hqdefault.jpg"
     },
@@ -2593,7 +2575,7 @@
      "title": "Kendrick Lamar - reincarnated (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 22115974,
+     "views": 22120030,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Ek7UvQPCQnE/hqdefault.jpg"
     },
@@ -2602,7 +2584,7 @@
      "title": "Kendrick Lamar - hey now (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 21796000,
+     "views": 21799286,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/9PumlOWjXMM/hqdefault.jpg"
     },
@@ -2611,7 +2593,7 @@
      "title": "The Romantic Station by Bruno Mars",
      "published": "2026-03-09T16:10:04+00:00",
      "channel": "Bruno Mars",
-     "views": 20011443,
+     "views": 20048766,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/4J41KdZ3JR8/hqdefault.jpg"
     },
@@ -2620,7 +2602,7 @@
      "title": "Bruno Mars - Risk It All [Live From The Romantic Tour]",
      "published": "2026-05-26T16:04:23+00:00",
      "channel": "Bruno Mars",
-     "views": 17928902,
+     "views": 17965448,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/aFbueod4reQ/hqdefault.jpg"
     },
@@ -2629,7 +2611,7 @@
      "title": "The Weeknd - Closing Night",
      "published": "2025-09-03T20:24:31+00:00",
      "channel": "The Weeknd",
-     "views": 17651631,
+     "views": 17662866,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/JkDHARbprq8/hqdefault.jpg"
     },
@@ -2638,7 +2620,7 @@
      "title": "Kendrick Lamar - heart pt. 6 (Official Audio)",
      "published": "2024-11-22T17:08:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 17148859,
+     "views": 17151619,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/m-PO1_fzxVM/hqdefault.jpg"
     }
@@ -2664,7 +2646,7 @@
      "title": "Sabrina Carpenter - House Tour (Official Video)",
      "published": "2026-04-06T15:00:06+00:00",
      "channel": "Sabrina Carpenter",
-     "views": 44354311,
+     "views": 44397653,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/KWoTyfPsqbE/hqdefault.jpg"
     },
@@ -2673,7 +2655,7 @@
      "title": "Taylor Swift - I Knew It, I Knew You (from Toy Story 5)",
      "published": "2026-06-07T19:00:36+00:00",
      "channel": "Taylor Swift",
-     "views": 36848129,
+     "views": 36890572,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hDU4GB1PTxc/hqdefault.jpg"
     },
@@ -2682,7 +2664,7 @@
      "title": "Taylor Swift - The Life of a Showgirl: The Encore STATION",
      "published": "2026-09-24T23:35:13+00:00",
      "channel": "Taylor Swift",
-     "views": 34842607,
+     "views": 34875342,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/c0Y4PqvDvqc/hqdefault.jpg"
     },
@@ -2691,7 +2673,7 @@
      "title": "Taylor Swift - Patient Zero (Official Music Video)",
      "published": "2026-09-29T22:00:19+00:00",
      "channel": "Taylor Swift",
-     "views": 33701579,
+     "views": 33803069,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/mw3kSNIxjqo/hqdefault.jpg"
     },
@@ -2700,7 +2682,7 @@
      "title": "Bruno Mars - Dance With Me [Official Music Video]",
      "published": "2026-10-01T16:00:04+00:00",
      "channel": "Bruno Mars",
-     "views": 24048650,
+     "views": 24095073,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1l7wbZmdtys/hqdefault.jpg"
     },
@@ -2709,7 +2691,7 @@
      "title": "The Romantic Station by Bruno Mars",
      "published": "2026-03-09T16:10:04+00:00",
      "channel": "Bruno Mars",
-     "views": 20011443,
+     "views": 20048766,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/4J41KdZ3JR8/hqdefault.jpg"
     },
@@ -2718,7 +2700,7 @@
      "title": "Bruno Mars - Risk It All [Live From The Romantic Tour]",
      "published": "2026-05-26T16:04:23+00:00",
      "channel": "Bruno Mars",
-     "views": 17928902,
+     "views": 17965448,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/aFbueod4reQ/hqdefault.jpg"
     },
@@ -2727,7 +2709,7 @@
      "title": "Taylor Swift - Patient Zero (Official Lyric Video)",
      "published": "2026-09-26T00:01:38+00:00",
      "channel": "Taylor Swift",
-     "views": 16624518,
+     "views": 16660392,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/BpR280fXISA/hqdefault.jpg"
     },
@@ -2736,7 +2718,7 @@
      "title": "Sabrina Carpenter - Manchild (Live From The 68th Annual GRAMMY Awards / 2026)",
      "published": "2026-02-18T17:00:15+00:00",
      "channel": "Sabrina Carpenter",
-     "views": 15700108,
+     "views": 15711200,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/7uEp74EuZSk/hqdefault.jpg"
     },
@@ -2745,7 +2727,7 @@
      "title": "Bruno Mars - Lo Arriesgo Todo [Official Lyric Video]",
      "published": "2026-05-08T04:00:41+00:00",
      "channel": "Bruno Mars",
-     "views": 15370728,
+     "views": 15384364,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/bwuUarZDeyA/hqdefault.jpg"
     },
@@ -2754,7 +2736,7 @@
      "title": "Taylor Swift - Elizabeth Taylor (Official Music Video)",
      "published": "2026-04-02T12:00:54+00:00",
      "channel": "Taylor Swift",
-     "views": 11404987,
+     "views": 11414947,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/WqbJT_vC0rs/hqdefault.jpg"
     },
@@ -2763,7 +2745,7 @@
      "title": "Bruno Mars - Dance With Me [Live from the 2026 VMAs]",
      "published": "2026-09-30T20:30:30+00:00",
      "channel": "Bruno Mars",
-     "views": 10637770,
+     "views": 10646854,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/7f1g9pqGo6Q/hqdefault.jpg"
     },
@@ -2772,7 +2754,7 @@
      "title": "Bruno Mars - Dance With Me [Official Audio]",
      "published": "2026-02-27T05:00:47+00:00",
      "channel": "Bruno Mars",
-     "views": 10165793,
+     "views": 10169808,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/62rgRxlM4-E/hqdefault.jpg"
     },
@@ -2781,7 +2763,7 @@
      "title": "Taylor Swift - I Knew It, I Knew You x Our Song (Live From The 60th CMA Awards)",
      "published": "2026-11-19T11:00:19+00:00",
      "channel": "Taylor Swift",
-     "views": 8971501,
+     "views": 9071659,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/LJC7mgjp5FQ/hqdefault.jpg"
     },
@@ -2790,7 +2772,7 @@
      "title": "Taylor Swift Performance - The Icon Sessions at the Grammy Museum",
      "published": "2026-08-24T23:02:12+00:00",
      "channel": "Taylor Swift",
-     "views": 6929728,
+     "views": 6934831,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/_9jaJtmraXA/hqdefault.jpg"
     },
@@ -2799,7 +2781,7 @@
      "title": "Sabrina Carpenter - Such A Funny Way (Lyric Video)",
      "published": "2025-12-24T17:01:25+00:00",
      "channel": "Sabrina Carpenter",
-     "views": 6875472,
+     "views": 6880459,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/oaJKUCgSSkc/hqdefault.jpg"
     },
@@ -2808,7 +2790,7 @@
      "title": "Taylor Swift - Cleveland! (Official Lyric Video)",
      "published": "2026-09-26T00:01:38+00:00",
      "channel": "Taylor Swift",
-     "views": 6823190,
+     "views": 6831989,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/jfVVXYTZykw/hqdefault.jpg"
     },
@@ -2817,7 +2799,7 @@
      "title": "Taylor Swift - Babylon (Official Lyric Video)",
      "published": "2026-09-26T00:01:38+00:00",
      "channel": "Taylor Swift",
-     "views": 6444976,
+     "views": 6459420,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/tZnNLoPKriU/hqdefault.jpg"
     },
@@ -2826,7 +2808,7 @@
      "title": "Taylor Swift - Pink Clouding (Official Lyric Video)",
      "published": "2026-09-26T00:01:38+00:00",
      "channel": "Taylor Swift",
-     "views": 5969828,
+     "views": 5983627,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/kXOKQCtttbw/hqdefault.jpg"
     },
@@ -2835,7 +2817,7 @@
      "title": "Taylor Swift - Patient Zero (Expanded Video)",
      "published": "2026-10-05T04:00:36+00:00",
      "channel": "Taylor Swift",
-     "views": 5802050,
+     "views": 5809028,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/j8pR1tyoRFc/hqdefault.jpg"
     }
@@ -2862,7 +2844,7 @@
      "title": "Kendrick Lamar - luther (Official Audio)",
      "published": "2024-11-22T17:08:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 187983680,
+     "views": 188032825,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/HfWLgELllZs/hqdefault.jpg"
     },
@@ -2871,7 +2853,7 @@
      "title": "Kendrick Lamar - tv off (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 163437574,
+     "views": 163465662,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/U8F5G5wR1mk/hqdefault.jpg"
     },
@@ -2880,7 +2862,7 @@
      "title": "squabble up",
      "published": "2024-11-25T18:07:36+00:00",
      "channel": "Kendrick Lamar",
-     "views": 77906403,
+     "views": 77912176,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/fuV4yQWdn_4/hqdefault.jpg"
     },
@@ -2889,7 +2871,7 @@
      "title": "Kendrick Lamar, SZA - luther",
      "published": "2025-04-11T16:01:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 70824583,
+     "views": 70846968,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/sNY_2TEmzho/hqdefault.jpg"
     },
@@ -2898,7 +2880,7 @@
      "title": "Kendrick Lamar - peekaboo (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 60355665,
+     "views": 60367511,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/cbHkzwa0QmM/hqdefault.jpg"
     },
@@ -2907,7 +2889,7 @@
      "title": "Feeling Gorgeous? Try this effect #Vie",
      "published": "2025-10-09T15:33:13+00:00",
      "channel": "Doja Cat",
-     "views": 53959954,
+     "views": 53960119,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/M0v4QtWJewg/hqdefault.jpg"
     },
@@ -2916,7 +2898,7 @@
      "title": "Kendrick Lamar - wacced out murals (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 35488064,
+     "views": 35492897,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/YwUQ_5iV9pY/hqdefault.jpg"
     },
@@ -2925,7 +2907,7 @@
      "title": "Kendrick Lamar - reincarnated (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 22115974,
+     "views": 22120030,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Ek7UvQPCQnE/hqdefault.jpg"
     },
@@ -2934,7 +2916,7 @@
      "title": "Kendrick Lamar - hey now (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 21796000,
+     "views": 21799286,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/9PumlOWjXMM/hqdefault.jpg"
     },
@@ -2943,7 +2925,7 @@
      "title": "Kendrick Lamar - heart pt. 6 (Official Audio)",
      "published": "2024-11-22T17:08:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 17148859,
+     "views": 17151619,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/m-PO1_fzxVM/hqdefault.jpg"
     },
@@ -2952,7 +2934,7 @@
      "title": "Kendrick Lamar - man at the garden (Official Audio)",
      "published": "2024-11-22T17:08:34+00:00",
      "channel": "Kendrick Lamar",
-     "views": 15123601,
+     "views": 15126307,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/wiALRpD0Ztg/hqdefault.jpg"
     },
@@ -2961,7 +2943,7 @@
      "title": "Kendrick Lamar - squabble up (Official Audio)",
      "published": "2024-11-22T17:09:15+00:00",
      "channel": "Kendrick Lamar",
-     "views": 14789323,
+     "views": 14790380,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/NYH6Oa4PXlY/hqdefault.jpg"
     },
@@ -2970,7 +2952,7 @@
      "title": "Kendrick Lamar - dodger blue (Official Audio)",
      "published": "2024-11-22T17:08:32+00:00",
      "channel": "Kendrick Lamar",
-     "views": 14389724,
+     "views": 14392079,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/c7y2ziOBA1s/hqdefault.jpg"
     },
@@ -2979,7 +2961,7 @@
      "title": "GNX",
      "published": "2024-11-22T16:30:18+00:00",
      "channel": "Kendrick Lamar",
-     "views": 11616258,
+     "views": 11617510,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/D7liwdjvhWc/hqdefault.jpg"
     },
@@ -2988,7 +2970,7 @@
      "title": "Kendrick Lamar - gloria (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 11417961,
+     "views": 11419475,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/G5YwhjCywvw/hqdefault.jpg"
     },
@@ -2997,7 +2979,7 @@
      "title": "Eminem - Everybody’s Looking At Me [Official Audio]",
      "published": "2025-08-26T04:03:34+00:00",
      "channel": "EminemMusic",
-     "views": 10845368,
+     "views": 10848869,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/IKU-yswi8HU/hqdefault.jpg"
     },
@@ -3006,7 +2988,7 @@
      "title": "GOOSEBUMPS WORLD RECORD",
      "published": "2017-05-17T03:13:05+00:00",
      "channel": "Travis Scott",
-     "views": 8688786,
+     "views": 8688798,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/pNjLMFrQAvw/hqdefault.jpg"
     },
@@ -3015,7 +2997,7 @@
      "title": "Kendrick Lamar - gnx (Official Audio)",
      "published": "2024-11-22T17:08:31+00:00",
      "channel": "Kendrick Lamar",
-     "views": 8659660,
+     "views": 8660789,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/8sfLudpdZPU/hqdefault.jpg"
     },
@@ -3024,7 +3006,7 @@
      "title": "Doja Cat - Stranger (Official Video)",
      "published": "2025-09-30T00:30:08+00:00",
      "channel": "Doja Cat",
-     "views": 7740976,
+     "views": 7744123,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/U-124RmcV7I/hqdefault.jpg"
     },
@@ -3033,7 +3015,7 @@
      "title": "Eminem - The Real Slim Shady & The Way I Am (Live at MTV Music Awards 2000)",
      "published": "2025-05-23T04:00:55+00:00",
      "channel": "EminemMusic",
-     "views": 4715679,
+     "views": 4721402,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/cdssTIMXQ1Y/hqdefault.jpg"
     }
@@ -3064,7 +3046,7 @@
      "title": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
      "published": "2026-11-20T14:00:02+00:00",
      "channel": "HYBE LABELS",
-     "views": 37485593,
+     "views": 39291844,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/j_Z3_4aFQxQ/hqdefault.jpg"
     },
@@ -3073,7 +3055,7 @@
      "title": "TXT (투모로우바이투게더) 'Angel Bite' Official MV",
      "published": "2026-11-16T08:58:08+00:00",
      "channel": "HYBE LABELS",
-     "views": 33336279,
+     "views": 33420298,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/M9G4guYg-i8/hqdefault.jpg"
     },
@@ -3082,7 +3064,7 @@
      "title": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
      "published": "2026-11-09T09:00:20+00:00",
      "channel": "SMTOWN",
-     "views": 28270066,
+     "views": 28293840,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/wG7pnZttup8/hqdefault.jpg"
     },
@@ -3091,7 +3073,7 @@
      "title": "NAYEON “BABY ANGEL” M/V",
      "published": "2026-11-20T05:00:03+00:00",
      "channel": "JYP Entertainment",
-     "views": 25541164,
+     "views": 25583081,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/0JQ9k6kcKVs/hqdefault.jpg"
     },
@@ -3100,7 +3082,7 @@
      "title": "RIIZE 라이즈 'Insomnia' MV",
      "published": "2026-10-25T15:00:04+00:00",
      "channel": "SMTOWN",
-     "views": 15552028,
+     "views": 15562275,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/RgkoXU4BlOE/hqdefault.jpg"
     },
@@ -3109,7 +3091,7 @@
      "title": "BLACKPINK - ‘Champion’ (Official Audio)",
      "published": "2026-03-01T05:01:07+00:00",
      "channel": "BLACKPINK",
-     "views": 12230446,
+     "views": 12236870,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/PgOGYHPoPsE/hqdefault.jpg"
     },
@@ -3118,7 +3100,7 @@
      "title": "EXO-KASE 엑소-카이세훈 'Waking Up The City' MV",
      "published": "2026-12-01T09:00:08+00:00",
      "channel": "SMTOWN",
-     "views": 9776511,
+     "views": 9820801,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/wWvcqdz_jgE/hqdefault.jpg"
     },
@@ -3127,7 +3109,7 @@
      "title": "3 DAYS IN LA l V’s VLOG",
      "published": "2026-10-15T10:00:07+00:00",
      "channel": "BANGTANTV",
-     "views": 7500508,
+     "views": 7510517,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1qOJvWakMz0/hqdefault.jpg"
     },
@@ -3136,7 +3118,7 @@
      "title": "NiziU(니쥬) \"Jolly Jolly\" M/V",
      "published": "2026-12-01T15:00:12+00:00",
      "channel": "JYP Entertainment",
-     "views": 6855796,
+     "views": 7298650,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/AE8HrVUTqaU/hqdefault.jpg"
     },
@@ -3145,7 +3127,7 @@
      "title": "BLACKPINK - ‘Me and my’ (Official Audio)",
      "published": "2026-03-01T05:02:00+00:00",
      "channel": "BLACKPINK",
-     "views": 6687055,
+     "views": 6690356,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/AJ2QxtR0dJc/hqdefault.jpg"
     },
@@ -3154,16 +3136,25 @@
      "title": "NAYEON “BOY” M/V",
      "published": "2026-11-26T13:00:39+00:00",
      "channel": "JYP Entertainment",
-     "views": 6044633,
+     "views": 6193070,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/QrxDetnioXA/hqdefault.jpg"
+    },
+    {
+     "id": "OPPPiB0SbsU",
+     "title": "흥💢💢",
+     "published": "2026-12-02T05:30:15+00:00",
+     "channel": "ILLIT",
+     "views": 5369413,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/OPPPiB0SbsU/hqdefault.jpg"
     },
     {
      "id": "JvzbFG4-5W4",
      "title": "XIAOJUN 샤오쥔 'Hey, Somebody (English Ver.)' MV",
      "published": "2026-10-26T03:00:23+00:00",
      "channel": "SMTOWN",
-     "views": 5295367,
+     "views": 5296062,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/JvzbFG4-5W4/hqdefault.jpg"
     },
@@ -3172,25 +3163,16 @@
      "title": "‘GO’ with JISOO",
      "published": "2026-03-05T08:01:02+00:00",
      "channel": "BLACKPINK",
-     "views": 5211063,
+     "views": 5212591,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/v33fDKrzbhg/hqdefault.jpg"
-    },
-    {
-     "id": "OPPPiB0SbsU",
-     "title": "흥💢💢",
-     "published": "2026-12-02T05:30:15+00:00",
-     "channel": "ILLIT",
-     "views": 5185137,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/OPPPiB0SbsU/hqdefault.jpg"
     },
     {
      "id": "k--lCrP69hg",
      "title": "BLACKPINK 10TH ANNIVERSARY",
      "published": "2026-08-08T02:59:56+00:00",
      "channel": "BLACKPINK",
-     "views": 4724147,
+     "views": 4726629,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/k--lCrP69hg/hqdefault.jpg"
     },
@@ -3199,7 +3181,7 @@
      "title": "‘GO’ with LISA",
      "published": "2026-03-09T08:30:01+00:00",
      "channel": "BLACKPINK",
-     "views": 4546535,
+     "views": 4549412,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/1EmQk31ImH0/hqdefault.jpg"
     },
@@ -3208,7 +3190,7 @@
      "title": "‘GO’ with JENNIE",
      "published": "2026-03-05T08:30:01+00:00",
      "channel": "BLACKPINK",
-     "views": 4206845,
+     "views": 4208467,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/_lK8YkoOYUI/hqdefault.jpg"
     },
@@ -3217,7 +3199,7 @@
      "title": "BLACKPINK - ‘Fxxxboy’ (Official Audio)",
      "published": "2026-03-01T05:00:48+00:00",
      "channel": "BLACKPINK",
-     "views": 4120680,
+     "views": 4122863,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/bgKZC7BgG-M/hqdefault.jpg"
     },
@@ -3226,7 +3208,7 @@
      "title": "BLACKPINK - ‘GO’ M/V HIGHLIGHT CLIP",
      "published": "2026-02-28T03:00:29+00:00",
      "channel": "BLACKPINK",
-     "views": 3992735,
+     "views": 3993706,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/PWBgiqpOQqo/hqdefault.jpg"
     },
@@ -3235,7 +3217,7 @@
      "title": "‘GO’ with ROSÉ",
      "published": "2026-03-09T08:00:06+00:00",
      "channel": "BLACKPINK",
-     "views": 3490044,
+     "views": 3492117,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/7F-XXeRzNb8/hqdefault.jpg"
     }
@@ -3261,7 +3243,7 @@
      "title": "米津玄師「夜鷹」Kenshi Yonezu - Yodaka",
      "published": "2026-07-15T11:00:06+00:00",
      "channel": "Kenshi Yonezu  米津玄師",
-     "views": 11535472,
+     "views": 11550366,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/l2jvIuTp534/hqdefault.jpg"
     },
@@ -3270,7 +3252,7 @@
      "title": "Mrs. GREEN APPLE「プロジェクト4」Official Music Video",
      "published": "2026-11-23T11:00:07+00:00",
      "channel": "Mrs. GREEN APPLE",
-     "views": 10773008,
+     "views": 10919210,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Rmskp6rQxF8/hqdefault.jpg"
     },
@@ -3279,7 +3261,7 @@
      "title": "【Ado】BRAIN 歌いました",
      "published": "2026-11-14T11:00:07+00:00",
      "channel": "Ado",
-     "views": 5086705,
+     "views": 5142440,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/wodpaLwL7II/hqdefault.jpg"
     },
@@ -3288,7 +3270,7 @@
      "title": "Kenshi Yonezu - Lemon  (Live)   Music Video 10億回記念 🍋  Celebrating 1 Billion Views",
      "published": "2026-11-04T11:00:09+00:00",
      "channel": "Kenshi Yonezu  米津玄師",
-     "views": 4439966,
+     "views": 4467534,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Hn0IiJlBV8Y/hqdefault.jpg"
     },
@@ -3297,7 +3279,7 @@
      "title": "米津玄師「夜鷹」×『キングダム 魂の決戦』公開記念PV",
      "published": "2026-07-31T10:59:41+00:00",
      "channel": "Kenshi Yonezu  米津玄師",
-     "views": 3691131,
+     "views": 3699022,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/qdawWNhgzRo/hqdefault.jpg"
     },
@@ -3306,7 +3288,7 @@
      "title": "【Ado】And July (Feat. DEAN, DJ Friz) cover (원곡：헤이즈 (Heize) )",
      "published": "2026-10-31T11:00:20+00:00",
      "channel": "Ado",
-     "views": 3098877,
+     "views": 3108304,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/BcjqWNViVU0/hqdefault.jpg"
     },
@@ -3315,7 +3297,7 @@
      "title": "YOASOBI「KILLA」Official Music Video",
      "published": "2026-11-28T12:00:09+00:00",
      "channel": "YOASOBI",
-     "views": 2746922,
+     "views": 2873748,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/K52lKbQymHg/hqdefault.jpg"
     },
@@ -3324,7 +3306,7 @@
      "title": "【Ado】シンカ",
      "published": "2026-11-26T11:00:08+00:00",
      "channel": "Ado",
-     "views": 2121766,
+     "views": 2152362,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Kd8gn8lqXqk/hqdefault.jpg"
     },
@@ -3333,7 +3315,7 @@
      "title": "Official髭男dism - スターダスト [Official Live Video]",
      "published": "2026-09-07T13:00:05+00:00",
      "channel": "Official髭男dism",
-     "views": 1723531,
+     "views": 1727692,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/8_fvXRL9VEY/hqdefault.jpg"
     },
@@ -3342,7 +3324,7 @@
      "title": "YOASOBIの曲の作り方 徹底解説 【KILLA】【データ全部見せます】【DTM】",
      "published": "2026-11-14T12:00:07+00:00",
      "channel": "YOASOBI",
-     "views": 1694116,
+     "views": 1710903,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/NALdTg5ZN5c/hqdefault.jpg"
     },
@@ -3351,7 +3333,7 @@
      "title": "YOASOBI 「KILLA」 at 京セラドーム大阪 【DOME TOUR 2026 超惑星】",
      "published": "2026-11-11T11:00:10+00:00",
      "channel": "YOASOBI",
-     "views": 1327727,
+     "views": 1348028,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1n-iLgXo9aY/hqdefault.jpg"
     },
@@ -3360,7 +3342,7 @@
      "title": "👽YouTube ショートエフェクト『MGA Kyohan Match 』#共犯マッチ#ミセス共犯#ミセスPOPS",
      "published": "2026-11-18T08:30:19+00:00",
      "channel": "Mrs. GREEN APPLE",
-     "views": 1280983,
+     "views": 1283401,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/bj0RVkNyP18/hqdefault.jpg"
     },
@@ -3369,7 +3351,7 @@
      "title": "夜鷹のMV公開されました。よろしく！",
      "published": "2026-07-15T11:11:18+00:00",
      "channel": "Kenshi Yonezu  米津玄師",
-     "views": 1168994,
+     "views": 1169083,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/oGKm9-kFSTY/hqdefault.jpg"
     },
@@ -3378,7 +3360,7 @@
      "title": "Mrs. GREEN APPLE「シンデレラ」MV Behind the Scenes",
      "published": "2026-10-25T15:00:01+00:00",
      "channel": "Mrs. GREEN APPLE",
-     "views": 1014331,
+     "views": 1015464,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/LH5q6MFrvoU/hqdefault.jpg"
     },
@@ -3387,7 +3369,7 @@
      "title": "YOASOBIのレコーディング全見せ【過酷】【３日かかった】【KILLA】",
      "published": "2026-11-22T13:30:08+00:00",
      "channel": "YOASOBI",
-     "views": 843252,
+     "views": 864314,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/IzePJ7M2XL8/hqdefault.jpg"
     },
@@ -3396,7 +3378,7 @@
      "title": "Ado Joins Ado's TAKEOVER in Sol’s RNG on Roblox!",
      "published": "2026-11-28T08:49:35+00:00",
      "channel": "Ado",
-     "views": 776573,
+     "views": 776561,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/aj6L387O7Kc/hqdefault.jpg"
     },
@@ -3405,7 +3387,7 @@
      "title": "【Ado】『Adoの歌ってみたアルバムその2』クロスフェード",
      "published": "2026-11-27T11:00:10+00:00",
      "channel": "Ado",
-     "views": 766072,
+     "views": 776105,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/9GCzJNsK0Mw/hqdefault.jpg"
     },
@@ -3414,7 +3396,7 @@
      "title": "Mrs. GREEN APPLE「プロジェクト4」Dance Practice Video | Steadicam & Overhead",
      "published": "2026-12-01T11:00:05+00:00",
      "channel": "Mrs. GREEN APPLE",
-     "views": 731443,
+     "views": 765129,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hYISO-EClFU/hqdefault.jpg"
     },
@@ -3423,18 +3405,18 @@
      "title": "プロジェクト𝟒 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 𝐌𝐮𝐬𝐢𝐜 𝐕𝐢𝐝𝐞𝐨⁡ ⁡#ミセスPOPS #プロジェクト4 #Project4 #MrsGREENAPPLE",
      "published": "2026-11-23T11:30:17+00:00",
      "channel": "Mrs. GREEN APPLE",
-     "views": 370373,
+     "views": 374185,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/K86OFQ5zh6I/hqdefault.jpg"
     },
     {
-     "id": "ppcFrC9Z7AY",
-     "title": "本当にありがとう！これからもLemonをよろしくお願いします　#Lemon",
-     "published": "2026-11-04T14:15:07+00:00",
-     "channel": "Kenshi Yonezu  米津玄師",
-     "views": 331490,
+     "id": "yz3HZBLPgjE",
+     "title": "プロジェクト𝟒 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥 𝐌𝐮𝐬𝐢𝐜 𝐕𝐢𝐝𝐞𝐨⁡ ⁡#ミセスPOPS #プロジェクト4 #Project4 #MrsGREENAPPLE",
+     "published": "2026-11-25T12:00:04+00:00",
+     "channel": "Mrs. GREEN APPLE",
+     "views": 334531,
      "short": true,
-     "thumb": "https://i.ytimg.com/vi/ppcFrC9Z7AY/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/yz3HZBLPgjE/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -3459,7 +3441,7 @@
      "title": "LUNAR Is Here - LUNAR",
      "published": "2026-10-26T12:00:21+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 2767528,
+     "views": 2785096,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/NEJA98TvcCk/hqdefault.jpg"
     },
@@ -3468,7 +3450,7 @@
      "title": "ผ่านไปอีกปี (New Year Near Me) - FREEHAND「Official MV」",
      "published": "2026-11-18T11:00:37+00:00",
      "channel": "Genierock",
-     "views": 1685394,
+     "views": 1727731,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/qNJJiFcG5EI/hqdefault.jpg"
     },
@@ -3477,7 +3459,7 @@
      "title": "รักครึ่งนึง อดทนครึ่งนึง - bodyslam「Official MV」",
      "published": "2026-11-25T11:00:24+00:00",
      "channel": "Genierock",
-     "views": 1600133,
+     "views": 1640500,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/CXNZFpfjlRk/hqdefault.jpg"
     },
@@ -3486,7 +3468,7 @@
      "title": "ใจภักดิ์ (wherever, whenever) Ost.Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา - William Jakrapatr",
      "published": "2026-11-04T08:00:04+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 1273362,
+     "views": 1282990,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/TnaOHfkN6sw/hqdefault.jpg"
     },
@@ -3495,7 +3477,7 @@
      "title": "I’m Your MUVMUV - MUVMUV",
      "published": "2026-11-08T09:00:17+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 767909,
+     "views": 773109,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/oshS6lZlt_0/hqdefault.jpg"
     },
@@ -3504,7 +3486,7 @@
      "title": "ครั้งหนึ่ง (One more night) Ost.You Maniac เดี๋ยวจะรักซะให้บ้า - William Jakrapatr",
      "published": "2026-10-24T14:45:13+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 642801,
+     "views": 645781,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/-lSafMnEuCo/hqdefault.jpg"
     },
@@ -3513,7 +3495,7 @@
      "title": "Here with you Ost.You Maniac เดี๋ยวจะรักซะให้บ้า - William Jakrapatr",
      "published": "2026-10-31T14:45:34+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 601049,
+     "views": 605256,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/NURdxAL9_3I/hqdefault.jpg"
     },
@@ -3522,7 +3504,7 @@
      "title": "ใจโหด (Fearless) Ost.หงเสนคลุกฝุ่น Lovers & Gangsters - Khaotung Thanawat",
      "published": "2026-10-28T10:00:00+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 593103,
+     "views": 595011,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Uj-e91h4T9Q/hqdefault.jpg"
     },
@@ -3531,7 +3513,7 @@
      "title": "Don't Come Down - Jan, JingJing",
      "published": "2026-11-18T09:00:35+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 577224,
+     "views": 583264,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/TC0T5m7kmmw/hqdefault.jpg"
     },
@@ -3540,34 +3522,34 @@
      "title": "The Parkinson feat. MANG - แฟนใหม่...ใกล้เธอ [ Official MV ]",
      "published": "2026-11-12T05:00:26+00:00",
      "channel": "Spicydisc",
-     "views": 441219,
+     "views": 444266,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/A_cDpmTp6Nc/hqdefault.jpg"
-    },
-    {
-     "id": "ueqRcbnps2w",
-     "title": "FANG - ดวงดาวเคลื่อน (EENY MINY MOE) [ Official MV ]",
-     "published": "2026-11-05T12:00:06+00:00",
-     "channel": "Spicydisc",
-     "views": 315949,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/ueqRcbnps2w/hqdefault.jpg"
     },
     {
      "id": "lOkoaj21YKo",
      "title": "Unkle T. - ให้อภัยแต่ไม่ลืม (scars) [ Official MV ]",
      "published": "2026-10-29T05:00:32+00:00",
      "channel": "Spicydisc",
-     "views": 312409,
+     "views": 329037,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/lOkoaj21YKo/hqdefault.jpg"
+    },
+    {
+     "id": "ueqRcbnps2w",
+     "title": "FANG - ดวงดาวเคลื่อน (EENY MINY MOE) [ Official MV ]",
+     "published": "2026-11-05T12:00:06+00:00",
+     "channel": "Spicydisc",
+     "views": 315972,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/ueqRcbnps2w/hqdefault.jpg"
     },
     {
      "id": "0SNvL4uQULQ",
      "title": "POLYCAT - 1 แถม 1 | 1 get 1 [Music Video]",
      "published": "2026-11-16T12:00:01+00:00",
      "channel": "SMALLROOM",
-     "views": 261131,
+     "views": 263013,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/0SNvL4uQULQ/hqdefault.jpg"
     },
@@ -3576,7 +3558,7 @@
      "title": "รักเลยตอนนี้ (Love Day) Ost.จิรภัทรจะเป็นเด็กดี Good Boy Series - Luke Peemsan, Mick Metas",
      "published": "2026-10-06T11:00:14+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 192596,
+     "views": 193332,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/-AxQsQhbS9w/hqdefault.jpg"
     },
@@ -3585,7 +3567,7 @@
      "title": "รักกันได้ยัง (Approved?) Ost.You Maniac เดี๋ยวจะรักซะให้บ้า - Barcode Tinnasit, Kin Thanachai",
      "published": "2026-10-03T14:45:16+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 191993,
+     "views": 192516,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/YPJqRuiEwzc/hqdefault.jpg"
     },
@@ -3594,7 +3576,7 @@
      "title": "NAP A LEAN - หารเท่า [ Official MV ]",
      "published": "2026-11-19T05:00:33+00:00",
      "channel": "Spicydisc",
-     "views": 180982,
+     "views": 181118,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/7hw0AcvgRf4/hqdefault.jpg"
     },
@@ -3603,7 +3585,7 @@
      "title": "บรรจบ (Reason of Seasons) Ost.หงเสนคลุกฝุ่น Lovers & Gangsters - THIRD",
      "published": "2026-11-06T14:40:10+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 176572,
+     "views": 177872,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/edfNkhUeV_E/hqdefault.jpg"
     },
@@ -3612,7 +3594,7 @@
      "title": "wadfah - Dream Girl [Music Video]",
      "published": "2026-11-12T12:00:29+00:00",
      "channel": "SMALLROOM",
-     "views": 161766,
+     "views": 161799,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/uCWTdhYbb_M/hqdefault.jpg"
     },
@@ -3621,7 +3603,7 @@
      "title": "SOBBOY - ยังหายใจ | [ Official Visualizer ]",
      "published": "2026-10-22T05:00:18+00:00",
      "channel": "Spicydisc",
-     "views": 159414,
+     "views": 159417,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/-yIRXwzeOx0/hqdefault.jpg"
     },
@@ -3630,7 +3612,7 @@
      "title": "ความหวังที่สอง (Rehope) Ost.จิรภัทรจะเป็นเด็กดี Good Boy Series - Luke Peemsan",
      "published": "2026-10-25T14:45:34+00:00",
      "channel": "GMMTV RECORDS",
-     "views": 142520,
+     "views": 143440,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/SifYD5w4sw4/hqdefault.jpg"
     }
@@ -3654,7 +3636,7 @@
      "title": "Martin Garrix & U2 - Fireflies (Official Video)",
      "published": "2026-08-21T15:00:30+00:00",
      "channel": "Martin Garrix",
-     "views": 3573139,
+     "views": 3581744,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/67auoS0oMzU/hqdefault.jpg"
     },
@@ -3663,7 +3645,7 @@
      "title": "Calvin Harris, Kasabian - Release The Pressure (Official Visualiser)",
      "published": "2026-02-06T18:00:43+00:00",
      "channel": "Calvin Harris",
-     "views": 3041195,
+     "views": 3043582,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/8NCvtqKmKHI/hqdefault.jpg"
     },
@@ -3672,7 +3654,7 @@
      "title": "Calvin Harris, Jazzy - Satisfy (Official Visualiser)",
      "published": "2026-06-11T16:00:06+00:00",
      "channel": "Calvin Harris",
-     "views": 2866131,
+     "views": 2870926,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/GEqcQnf05cw/hqdefault.jpg"
     },
@@ -3681,7 +3663,7 @@
      "title": "MARTIN GARRIX LIVE @ TOMORROWLAND 2026 (W2)",
      "published": "2026-07-28T15:00:36+00:00",
      "channel": "Martin Garrix",
-     "views": 2746834,
+     "views": 2755700,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/sqxFW3RXGdo/hqdefault.jpg"
     },
@@ -3690,7 +3672,7 @@
      "title": "MORTEN & David Guetta - London (feat. Tinie Tempah) | Live @ Stade de France",
      "published": "2026-11-27T14:56:22+00:00",
      "channel": "David Guetta",
-     "views": 2364601,
+     "views": 2373352,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/EHDeGSTNCcI/hqdefault.jpg"
     },
@@ -3699,7 +3681,7 @@
      "title": "Martin Garrix & Ed Sheeran - Repeat It (Acoustic Version) [Official Video]",
      "published": "2026-06-19T15:00:05+00:00",
      "channel": "Martin Garrix",
-     "views": 1529086,
+     "views": 1530583,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/yrt9GwugK7g/hqdefault.jpg"
     },
@@ -3708,7 +3690,7 @@
      "title": "MARTIN GARRIX LIVE @ ULTRA EUROPE 2026",
      "published": "2026-07-13T07:18:09+00:00",
      "channel": "Martin Garrix",
-     "views": 1433846,
+     "views": 1437594,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/ZBB5gESCsZI/hqdefault.jpg"
     },
@@ -3717,7 +3699,7 @@
      "title": "Calvin Harris, Jazzy - Satisfy (Official Audio)",
      "published": "2026-05-08T04:00:29+00:00",
      "channel": "Calvin Harris",
-     "views": 1145144,
+     "views": 1145985,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/VCUSH0pWnTc/hqdefault.jpg"
     },
@@ -3726,7 +3708,7 @@
      "title": "Calvin Harris - The Station",
      "published": "2026-09-09T16:24:58+00:00",
      "channel": "Calvin Harris",
-     "views": 752609,
+     "views": 756964,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/QJXse_NH9Ho/hqdefault.jpg"
     },
@@ -3735,25 +3717,16 @@
      "title": "Martin Garrix & U2 - Fireflies (Official Audio)",
      "published": "2026-07-24T15:00:23+00:00",
      "channel": "Martin Garrix",
-     "views": 738231,
+     "views": 738928,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/GdMOmi27vSM/hqdefault.jpg"
-    },
-    {
-     "id": "KXT-cQyvB48",
-     "title": "Come on Tour with Me | David Guetta",
-     "published": "2026-11-08T16:30:32+00:00",
-     "channel": "David Guetta",
-     "views": 640919,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/KXT-cQyvB48/hqdefault.jpg"
     },
     {
      "id": "4WL-z6cfTGU",
      "title": "THANK YOU CREAMFIELDS 🇬🇧❤️",
      "published": "2026-08-29T23:39:37+00:00",
      "channel": "Martin Garrix",
-     "views": 377856,
+     "views": 378099,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/4WL-z6cfTGU/hqdefault.jpg"
     },
@@ -3762,25 +3735,43 @@
      "title": "Calvin Harris, Kasabian - Release The Pressure (Official Audio)",
      "published": "2026-02-06T05:00:31+00:00",
      "channel": "Calvin Harris",
-     "views": 281737,
+     "views": 281883,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/JhWIGurLiT4/hqdefault.jpg"
+    },
+    {
+     "id": "tEFjpcNpQeU",
+     "title": "Martin Garrix & Aitana - Not Giving Up On Us (Official Video)",
+     "published": "2026-12-04T14:00:09+00:00",
+     "channel": "Martin Garrix",
+     "views": 200172,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/tEFjpcNpQeU/hqdefault.jpg"
     },
     {
      "id": "XS9qhu0FrfU",
      "title": "Calvin Harris, Jazzy - Satisfy (James Poole Remix - Official Audio)",
      "published": "2026-07-10T04:00:22+00:00",
      "channel": "Calvin Harris",
-     "views": 143280,
+     "views": 143419,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/XS9qhu0FrfU/hqdefault.jpg"
+    },
+    {
+     "id": "U88YwZxC6N4",
+     "title": "‘London’ in Paris with @MORTENofficial 💂⚡️",
+     "published": "2026-11-30T16:30:37+00:00",
+     "channel": "David Guetta",
+     "views": 141604,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/U88YwZxC6N4/hqdefault.jpg"
     },
     {
      "id": "37bcDhfHXf4",
      "title": "Calvin Harris, Jazzy - Satisfy (Extended Mix - Official Audio)",
      "published": "2026-05-22T04:00:02+00:00",
      "channel": "Calvin Harris",
-     "views": 141209,
+     "views": 141326,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/37bcDhfHXf4/hqdefault.jpg"
     },
@@ -3789,25 +3780,16 @@
      "title": "Bizarre with Madonna 🩷💙",
      "published": "2026-06-15T06:33:17+00:00",
      "channel": "Martin Garrix",
-     "views": 133377,
+     "views": 133486,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/pO5Ca1m2nbc/hqdefault.jpg"
-    },
-    {
-     "id": "U88YwZxC6N4",
-     "title": "‘London’ in Paris with @MORTENofficial 💂⚡️",
-     "published": "2026-11-30T16:30:37+00:00",
-     "channel": "David Guetta",
-     "views": 131747,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/U88YwZxC6N4/hqdefault.jpg"
     },
     {
      "id": "sGT52HmSkYA",
      "title": "Seoul is INSANE 🇰🇷🇰🇷❤️❤️",
      "published": "2026-10-09T08:43:33+00:00",
      "channel": "Martin Garrix",
-     "views": 129470,
+     "views": 129602,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/sGT52HmSkYA/hqdefault.jpg"
     },
@@ -3816,7 +3798,7 @@
      "title": "Calvin Harris, Kasabian - Release The Pressure (VIP Mix - Official Audio)",
      "published": "2026-02-27T05:00:41+00:00",
      "channel": "Calvin Harris",
-     "views": 125295,
+     "views": 125375,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/bW7J93uf8J4/hqdefault.jpg"
     },
@@ -3825,7 +3807,7 @@
      "title": "This Dream Of You out next friday!",
      "published": "2026-09-26T14:01:19+00:00",
      "channel": "Martin Garrix",
-     "views": 122924,
+     "views": 123209,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/EFQFj0RvSYo/hqdefault.jpg"
     }
@@ -3849,7 +3831,7 @@
      "title": "In The End [Live in São Paulo] (Official Video) - Linkin Park",
      "published": "2026-09-30T16:00:08+00:00",
      "channel": "Linkin Park",
-     "views": 3463990,
+     "views": 3487719,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/w3xqsMv6T_k/hqdefault.jpg"
     },
@@ -3858,25 +3840,16 @@
      "title": "Unshatter (Live in Munich) - Linkin Park",
      "published": "2026-09-29T16:00:36+00:00",
      "channel": "Linkin Park",
-     "views": 808923,
+     "views": 810319,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/eeeIX-jPCfU/hqdefault.jpg"
-    },
-    {
-     "id": "t9DAU-dHGtE",
-     "title": "the capture the flag game Dan and Mac have been working on, Last Flag, has a free demo live now.",
-     "published": "2026-02-23T16:01:14+00:00",
-     "channel": "ImagineDragons",
-     "views": 536639,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/t9DAU-dHGtE/hqdefault.jpg"
     },
     {
      "id": "sx0pL-IG9ZY",
      "title": "UNSHATTER | Now In Theaters",
      "published": "2026-09-30T18:00:18+00:00",
      "channel": "Linkin Park",
-     "views": 508013,
+     "views": 513020,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/sx0pL-IG9ZY/hqdefault.jpg"
     },
@@ -3885,7 +3858,7 @@
      "title": "Foo Fighters - Unconditional | Vevo Extended Play",
      "published": "2026-09-18T16:00:07+00:00",
      "channel": "Foo Fighters",
-     "views": 375887,
+     "views": 376159,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Rd5-TILAobA/hqdefault.jpg"
     },
@@ -3894,7 +3867,7 @@
      "title": "It's Time in Shanghai",
      "published": "2026-03-27T20:50:55+00:00",
      "channel": "ImagineDragons",
-     "views": 336634,
+     "views": 336749,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/aWD6obJpCeg/hqdefault.jpg"
     },
@@ -3903,7 +3876,7 @@
      "title": "warming up in Shanghai",
      "published": "2026-03-20T23:54:26+00:00",
      "channel": "ImagineDragons",
-     "views": 308294,
+     "views": 308356,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/Ms6usybFxnw/hqdefault.jpg"
     },
@@ -3912,7 +3885,7 @@
      "title": "Bones in Shanghai",
      "published": "2026-03-24T22:44:17+00:00",
      "channel": "ImagineDragons",
-     "views": 258575,
+     "views": 258670,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/IGa9h61sx94/hqdefault.jpg"
     },
@@ -3921,7 +3894,7 @@
      "title": "“Take Me Home Country Road” from the road",
      "published": "2026-04-23T22:00:09+00:00",
      "channel": "ImagineDragons",
-     "views": 228765,
+     "views": 228898,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/7WhbRl74OwM/hqdefault.jpg"
     },
@@ -3930,7 +3903,7 @@
      "title": "a beautiful day at #shanghaidisneyresort",
      "published": "2026-03-21T16:01:20+00:00",
      "channel": "ImagineDragons",
-     "views": 207442,
+     "views": 207520,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/vph4968EMfY/hqdefault.jpg"
     },
@@ -3939,7 +3912,7 @@
      "title": "Birds in Shanghai",
      "published": "2026-04-25T16:01:09+00:00",
      "channel": "ImagineDragons",
-     "views": 203624,
+     "views": 203843,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/miwpba28XAg/hqdefault.jpg"
     },
@@ -3948,7 +3921,7 @@
      "title": "Thank You Ian Beveridge!!!",
      "published": "2026-11-17T19:57:46+00:00",
      "channel": "Foo Fighters",
-     "views": 185760,
+     "views": 186085,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/RKlAqGYzx7U/hqdefault.jpg"
     },
@@ -3957,7 +3930,7 @@
      "title": "Believer in Chengdu",
      "published": "2026-04-23T16:00:13+00:00",
      "channel": "ImagineDragons",
-     "views": 178789,
+     "views": 178906,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/4uyzzOryMuw/hqdefault.jpg"
     },
@@ -3966,7 +3939,7 @@
      "title": "Enemy in Chengdu",
      "published": "2026-04-24T17:00:53+00:00",
      "channel": "ImagineDragons",
-     "views": 166564,
+     "views": 166720,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/fVhw3TOqTwI/hqdefault.jpg"
     },
@@ -3975,7 +3948,7 @@
      "title": "some unforgettable nights in Shanghai 🧡",
      "published": "2026-03-25T02:00:35+00:00",
      "channel": "ImagineDragons",
-     "views": 166384,
+     "views": 166464,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/g-7rrD6dhWM/hqdefault.jpg"
     },
@@ -3984,7 +3957,7 @@
      "title": "All of the \"What Ifs\" | UNSHATTER",
      "published": "2026-09-29T19:00:40+00:00",
      "channel": "Linkin Park",
-     "views": 152485,
+     "views": 152595,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/UJLnAxofL4w/hqdefault.jpg"
     },
@@ -3993,7 +3966,7 @@
      "title": "Foo Fighters - Caught in the Echo | Vevo Extended Play",
      "published": "2026-09-16T16:00:18+00:00",
      "channel": "Foo Fighters",
-     "views": 149773,
+     "views": 149892,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/_A_b-zZXjPk/hqdefault.jpg"
     },
@@ -4002,7 +3975,7 @@
      "title": "thank you Guangzhou",
      "published": "2026-04-22T22:19:04+00:00",
      "channel": "ImagineDragons",
-     "views": 131807,
+     "views": 131897,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/_X88KMSri0M/hqdefault.jpg"
     },
@@ -4011,7 +3984,7 @@
      "title": "Sorry to the moviegoers in these theaters who were rudely interrupted by Mike, Emily and Colin.",
      "published": "2026-10-01T20:46:53+00:00",
      "channel": "Linkin Park",
-     "views": 130346,
+     "views": 130561,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/a-pw6MLvxG4/hqdefault.jpg"
     },
@@ -4020,9 +3993,18 @@
      "title": "The LIVING THINGS Limited Edition Red Smoke Vinyl will be released on November 20th.",
      "published": "2026-10-09T04:15:26+00:00",
      "channel": "Linkin Park",
-     "views": 127821,
+     "views": 128360,
      "short": true,
      "thumb": "https://i.ytimg.com/vi/bMMG9TqH7Cg/hqdefault.jpg"
+    },
+    {
+     "id": "GParSoCydak",
+     "title": "Foo Fighters - Your Favorite Toy (Short Film) | Vevo Extended Play",
+     "published": "2026-09-25T16:00:21+00:00",
+     "channel": "Foo Fighters",
+     "views": 127686,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/GParSoCydak/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
@@ -4045,7 +4027,7 @@
      "title": "The Weeknd - Hong Kong (feat. 王菲季候風) (Official Music Video)",
      "published": "2026-11-12T16:00:33+00:00",
      "channel": "The Weeknd",
-     "views": 35303409,
+     "views": 35638559,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hX9S94XsySk/hqdefault.jpg"
     },
@@ -4054,7 +4036,7 @@
      "title": "SZA - Crybaby (Official Audio)",
      "published": "2024-12-20T20:00:34+00:00",
      "channel": "SZA",
-     "views": 31228328,
+     "views": 31242123,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/xuZDP6uSD-Q/hqdefault.jpg"
     },
@@ -4063,7 +4045,7 @@
      "title": "Bruno Mars - Dance With Me [Official Music Video]",
      "published": "2026-10-01T16:00:04+00:00",
      "channel": "Bruno Mars",
-     "views": 24048650,
+     "views": 24095073,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1l7wbZmdtys/hqdefault.jpg"
     },
@@ -4072,7 +4054,7 @@
      "title": "SZA - BMF (Official Audio)",
      "published": "2024-12-20T20:00:20+00:00",
      "channel": "SZA",
-     "views": 22646498,
+     "views": 22650571,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/hWjwNgiLMgA/hqdefault.jpg"
     },
@@ -4081,7 +4063,7 @@
      "title": "The Romantic Station by Bruno Mars",
      "published": "2026-03-09T16:10:04+00:00",
      "channel": "Bruno Mars",
-     "views": 20011443,
+     "views": 20048766,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/4J41KdZ3JR8/hqdefault.jpg"
     },
@@ -4090,7 +4072,7 @@
      "title": "Bruno Mars - Risk It All [Live From The Romantic Tour]",
      "published": "2026-05-26T16:04:23+00:00",
      "channel": "Bruno Mars",
-     "views": 17928902,
+     "views": 17965448,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/aFbueod4reQ/hqdefault.jpg"
     },
@@ -4099,7 +4081,7 @@
      "title": "The Weeknd - Closing Night",
      "published": "2025-09-03T20:24:31+00:00",
      "channel": "The Weeknd",
-     "views": 17651631,
+     "views": 17662866,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/JkDHARbprq8/hqdefault.jpg"
     },
@@ -4108,7 +4090,7 @@
      "title": "The Weeknd - Baptized In Fear (Official Music Video)",
      "published": "2025-06-06T14:00:07+00:00",
      "channel": "The Weeknd",
-     "views": 16778442,
+     "views": 16788769,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/8zHWTsdnC7A/hqdefault.jpg"
     },
@@ -4117,7 +4099,7 @@
      "title": "Bruno Mars - Lo Arriesgo Todo [Official Lyric Video]",
      "published": "2026-05-08T04:00:41+00:00",
      "channel": "Bruno Mars",
-     "views": 15370728,
+     "views": 15384364,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/bwuUarZDeyA/hqdefault.jpg"
     },
@@ -4126,7 +4108,7 @@
      "title": "Hurry Up Tomorrow (2025) Official Trailer #2 – Abel Tesfaye, Jenna Ortega, Barry Keoghan",
      "published": "2025-04-01T19:23:51+00:00",
      "channel": "The Weeknd",
-     "views": 15100136,
+     "views": 15100236,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/gqZ5zQU0Cs0/hqdefault.jpg"
     },
@@ -4135,7 +4117,7 @@
      "title": "SZA - 30 For 30 feat. Kendrick Lamar (Official Audio)",
      "published": "2024-12-20T20:00:16+00:00",
      "channel": "SZA",
-     "views": 12560731,
+     "views": 12562412,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/NEnephbahLA/hqdefault.jpg"
     },
@@ -4144,7 +4126,7 @@
      "title": "The Weeknd - Drive (Official Music Video)",
      "published": "2025-04-18T14:00:21+00:00",
      "channel": "The Weeknd",
-     "views": 12375353,
+     "views": 12377536,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Fv2Y1odMjvE/hqdefault.jpg"
     },
@@ -4153,7 +4135,7 @@
      "title": "Bruno Mars - Dance With Me [Live from the 2026 VMAs]",
      "published": "2026-09-30T20:30:30+00:00",
      "channel": "Bruno Mars",
-     "views": 10637770,
+     "views": 10646854,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/7f1g9pqGo6Q/hqdefault.jpg"
     },
@@ -4162,7 +4144,7 @@
      "title": "Bruno Mars - Dance With Me [Official Audio]",
      "published": "2026-02-27T05:00:47+00:00",
      "channel": "Bruno Mars",
-     "views": 10165793,
+     "views": 10169808,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/62rgRxlM4-E/hqdefault.jpg"
     },
@@ -4171,7 +4153,7 @@
      "title": "The Weeknd - Society",
      "published": "2025-09-11T22:05:21+00:00",
      "channel": "The Weeknd",
-     "views": 9557739,
+     "views": 9567480,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Mh68QRg9MH8/hqdefault.jpg"
     },
@@ -4180,7 +4162,7 @@
      "title": "SZA - Another Life (Official Audio)",
      "published": "2024-12-20T20:00:06+00:00",
      "channel": "SZA",
-     "views": 8323689,
+     "views": 8325869,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/EH-lks6C590/hqdefault.jpg"
     },
@@ -4189,7 +4171,7 @@
      "title": "SZA - Diamond Boy (DTM) [Official Audio]",
      "published": "2024-12-20T20:00:26+00:00",
      "channel": "SZA",
-     "views": 8114587,
+     "views": 8118543,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/mGO1x4POQuw/hqdefault.jpg"
     },
@@ -4198,7 +4180,7 @@
      "title": "The Weeknd - Hurry Up Tomorrow (Official Video)",
      "published": "2025-05-17T16:33:27+00:00",
      "channel": "The Weeknd",
-     "views": 7493863,
+     "views": 7495545,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/GT8ornYrDEs/hqdefault.jpg"
     },
@@ -4207,7 +4189,7 @@
      "title": "Directed by Takashi Miike",
      "published": "2026-05-03T19:09:21+00:00",
      "channel": "The Weeknd",
-     "views": 7213197,
+     "views": 7214951,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/s1BkQ6ZnCfQ/hqdefault.jpg"
     },
@@ -4216,7 +4198,7 @@
      "title": "SZA - Open Arms (just SZA) (Official Lyric Video)",
      "published": "2025-02-10T00:00:38+00:00",
      "channel": "SZA",
-     "views": 6457812,
+     "views": 6462525,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/w3HGHyBaLpo/hqdefault.jpg"
     }
@@ -4240,115 +4222,97 @@
      "title": "Zombie on a Strict No-Humans Diet | # I'm Looking For a Zombie",
      "published": "2026-12-03T16:00:09+00:00",
      "channel": "Crunchyroll",
-     "views": 254137,
+     "views": 367956,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/1qk2T37nve0/hqdefault.jpg"
     },
     {
-     "id": "JofhincIKFY",
-     "title": "3 Anime Girls Sing The Most Beautiful Song You'll Ever Hear | The Laid-Off Cheat-Granting Mage",
-     "published": "2026-12-01T22:00:24+00:00",
-     "channel": "Crunchyroll",
-     "views": 178290,
+     "id": "-2zFk7AMReo",
+     "title": "『魔法使いの夜』公開中PV　劇中歌：星が瞬くこんな夜に -movie ver.-",
+     "published": "2026-12-04T12:15:20+00:00",
+     "channel": "アニプレックス チャンネル",
+     "views": 220530,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/JofhincIKFY/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/-2zFk7AMReo/hqdefault.jpg"
     },
     {
      "id": "RJRBEKgptoU",
      "title": "【キャラクターPV】レモン・アーヴィン（CV：上田麗奈）｜TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」2027年1月9日放送開始！",
      "published": "2026-12-03T14:19:57+00:00",
      "channel": "アニプレックス チャンネル",
-     "views": 131413,
+     "views": 193129,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/RJRBEKgptoU/hqdefault.jpg"
-    },
-    {
-     "id": "NlnSu8OTkEk",
-     "title": "GROTESQQQUE  |  A(E)LIENS OFFICIAL TRAILER",
-     "published": "2026-11-28T01:00:08+00:00",
-     "channel": "Aniplex USA",
-     "views": 121093,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/NlnSu8OTkEk/hqdefault.jpg"
     },
     {
      "id": "JljT7tOcxsA",
      "title": "Noelle & Nozel vs Megicula | Black Clover Second Season",
      "published": "2026-12-03T16:00:32+00:00",
      "channel": "Crunchyroll",
-     "views": 92968,
+     "views": 115511,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/JljT7tOcxsA/hqdefault.jpg"
-    },
-    {
-     "id": "VO-JjVHv9xI",
-     "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 | Official Trailer | Crunchyroll",
-     "published": "2026-12-03T01:00:37+00:00",
-     "channel": "Crunchyroll",
-     "views": 68330,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/VO-JjVHv9xI/hqdefault.jpg"
-    },
-    {
-     "id": "3BzWfcJJP3I",
-     "title": "〈物語〉シリーズ 回顧録／『偽物語』かれんビー其ノ貳③ 2012年1月14日初回放送",
-     "published": "2026-12-03T10:00:17+00:00",
-     "channel": "アニプレックス チャンネル",
-     "views": 67261,
-     "short": true,
-     "thumb": "https://i.ytimg.com/vi/3BzWfcJJP3I/hqdefault.jpg"
     },
     {
      "id": "N0lxFE1n3tE",
      "title": "He Left His Party To Die So Karma Hit Him Hard | The Exiled Heavy Knight",
      "published": "2026-12-03T22:06:11+00:00",
      "channel": "Crunchyroll",
-     "views": 63904,
+     "views": 83341,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/N0lxFE1n3tE/hqdefault.jpg"
+    },
+    {
+     "id": "3BzWfcJJP3I",
+     "title": "〈物語〉シリーズ 回顧録／『偽物語』かれんビー其ノ貳③ 2012年1月14日初回放送",
+     "published": "2026-12-03T10:00:17+00:00",
+     "channel": "アニプレックス チャンネル",
+     "views": 82413,
+     "short": true,
+     "thumb": "https://i.ytimg.com/vi/3BzWfcJJP3I/hqdefault.jpg"
+    },
+    {
+     "id": "VO-JjVHv9xI",
+     "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 | Official Trailer | Crunchyroll",
+     "published": "2026-12-03T01:00:37+00:00",
+     "channel": "Crunchyroll",
+     "views": 73115,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/VO-JjVHv9xI/hqdefault.jpg"
     },
     {
      "id": "WX8lqz5PUow",
      "title": "【次回予告】TVアニメ『うちの弟どもがすみません』第22話「波立つ恋の嵐」｜毎週金曜24：00より放送中！",
      "published": "2026-12-03T09:00:24+00:00",
      "channel": "アニプレックス チャンネル",
-     "views": 56686,
+     "views": 63165,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/WX8lqz5PUow/hqdefault.jpg"
-    },
-    {
-     "id": "sMkP1VApSDc",
-     "title": "\"Can You Hide Your Inner Middle-aged Man?\" | The World's Strongest Witch",
-     "published": "2026-12-02T20:00:01+00:00",
-     "channel": "Crunchyroll",
-     "views": 56548,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/sMkP1VApSDc/hqdefault.jpg"
-    },
-    {
-     "id": "jAic98-zaXc",
-     "title": "She Played Them Like a Fiddle | Red River",
-     "published": "2026-12-02T16:00:06+00:00",
-     "channel": "Crunchyroll",
-     "views": 55503,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/jAic98-zaXc/hqdefault.jpg"
     },
     {
      "id": "gw_IlB8-u7Y",
      "title": "Hikaru vs Rafaga | Magic Knight Rayearth",
      "published": "2026-12-02T22:00:02+00:00",
      "channel": "Crunchyroll",
-     "views": 54437,
+     "views": 58652,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/gw_IlB8-u7Y/hqdefault.jpg"
+    },
+    {
+     "id": "sMkP1VApSDc",
+     "title": "\"Can You Hide Your Inner Middle-aged Man?\" | The World's Strongest Witch",
+     "published": "2026-12-02T20:00:01+00:00",
+     "channel": "Crunchyroll",
+     "views": 58144,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/sMkP1VApSDc/hqdefault.jpg"
     },
     {
      "id": "Bnbhj8ua9TM",
      "title": "郡上先輩",
      "published": "2026-12-03T09:35:51+00:00",
      "channel": "アニプレックス チャンネル",
-     "views": 43368,
+     "views": 49651,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Bnbhj8ua9TM/hqdefault.jpg"
     },
@@ -4357,7 +4321,7 @@
      "title": "He's Even More Dashing In Public | Witch Love Potion!",
      "published": "2026-12-03T18:00:37+00:00",
      "channel": "Crunchyroll",
-     "views": 37139,
+     "views": 46400,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/T-vlUiQb6vo/hqdefault.jpg"
     },
@@ -4366,43 +4330,52 @@
      "title": "Her Hair Has Lore | A Tale of the Secret Saint",
      "published": "2026-12-03T20:00:20+00:00",
      "channel": "Crunchyroll",
-     "views": 28879,
+     "views": 35267,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/nmoTZeSeztw/hqdefault.jpg"
     },
     {
-     "id": "NYGheevTWbk",
-     "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising- | CHARACTER TRAILER (NAGISA MOMOE)",
-     "published": "2026-11-27T21:00:09+00:00",
-     "channel": "Aniplex USA",
-     "views": 26697,
+     "id": "AmPHE0B5TMU",
+     "title": "オリジナルTVアニメ『バーテックスフォース』WEB予告｜第10話「そこに君がいる」",
+     "published": "2026-12-04T09:00:04+00:00",
+     "channel": "アニプレックス チャンネル",
+     "views": 33380,
      "short": false,
-     "thumb": "https://i.ytimg.com/vi/NYGheevTWbk/hqdefault.jpg"
-    },
-    {
-     "id": "JarZZTeLfEg",
-     "title": "Beware of the Monster in the Sand | PSYREN",
-     "published": "2026-12-02T14:00:33+00:00",
-     "channel": "Crunchyroll",
-     "views": 26394,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/JarZZTeLfEg/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/AmPHE0B5TMU/hqdefault.jpg"
     },
     {
      "id": "17D0vchyrE0",
      "title": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc  |  LÉVIS ROSEQUARTZ",
      "published": "2026-12-03T01:00:12+00:00",
      "channel": "Aniplex USA",
-     "views": 24997,
+     "views": 32864,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/17D0vchyrE0/hqdefault.jpg"
+    },
+    {
+     "id": "nc1yx0zNguw",
+     "title": "Misophonia Sufferers do NOT Watch This Clip | The Laid-Off Cheat-Granting Mage",
+     "published": "2026-12-04T18:00:07+00:00",
+     "channel": "Crunchyroll",
+     "views": 26269,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/nc1yx0zNguw/hqdefault.jpg"
+    },
+    {
+     "id": "i_WGYqh4GiY",
+     "title": "超特報『ジャンプ＋SHORTS』｜2027年劇場公開決定！",
+     "published": "2026-12-03T15:00:12+00:00",
+     "channel": "アニプレックス チャンネル",
+     "views": 25114,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/i_WGYqh4GiY/hqdefault.jpg"
     },
     {
      "id": "XVfYl8orXHM",
      "title": "GROTESQQQUE  |  NOCTURNE: NUIT GROTESQUE  OFFICIAL TRAILER",
      "published": "2026-11-29T18:00:16+00:00",
      "channel": "Aniplex USA",
-     "views": 24193,
+     "views": 24828,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/XVfYl8orXHM/hqdefault.jpg"
     },
@@ -4411,7 +4384,7 @@
      "title": "GROTESQQQUE  |  YOROSHIKU★Girl OFFICIAL TRAILER",
      "published": "2026-11-28T22:00:07+00:00",
      "channel": "Aniplex USA",
-     "views": 22565,
+     "views": 23105,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/oaTnQWMupVo/hqdefault.jpg"
     }
@@ -4429,29 +4402,38 @@
    "minViews": 5000,
    "videos": [
     {
-     "id": "vq1d-XUzF68",
-     "title": "「Rulings and Revelations -OMNIS LACRIMA-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
-     "published": "2026-11-26T09:00:16+00:00",
-     "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 9537,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/vq1d-XUzF68/hqdefault.jpg"
-    },
-    {
      "id": "kUygQ5CZed0",
      "title": "[Video Soundtrack] Tchita Uplands [FINAL FANTASY XII THE ZODIAC AGE]",
      "published": "2026-12-03T11:00:26+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 9321,
+     "views": 10521,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/kUygQ5CZed0/hqdefault.jpg"
+    },
+    {
+     "id": "uXvA8f9JEEo",
+     "title": "[CHRONO TRIGGER] Peaceful Days [Piano Cover]",
+     "published": "2026-12-04T10:55:32+00:00",
+     "channel": "SQUARE ENIX MUSIC Channel",
+     "views": 10390,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/uXvA8f9JEEo/hqdefault.jpg"
+    },
+    {
+     "id": "vq1d-XUzF68",
+     "title": "「Rulings and Revelations -OMNIS LACRIMA-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
+     "published": "2026-11-26T09:00:16+00:00",
+     "channel": "SQUARE ENIX MUSIC Channel",
+     "views": 9593,
+     "short": false,
+     "thumb": "https://i.ytimg.com/vi/vq1d-XUzF68/hqdefault.jpg"
     },
     {
      "id": "fA8ZHZWmdSg",
      "title": "「Drunk on Darkness -Veiled in Black-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
      "published": "2026-12-01T09:00:19+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 7112,
+     "views": 7199,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/fA8ZHZWmdSg/hqdefault.jpg"
     },
@@ -4460,7 +4442,7 @@
      "title": "「Serenade Fantastique for Piano -NOCTIS-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
      "published": "2026-11-26T08:59:26+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 6358,
+     "views": 6438,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/rgl6K8env9o/hqdefault.jpg"
     },
@@ -4469,7 +4451,7 @@
      "title": "「LUNA&NOCTIS medley」from Piano Collections - FINAL FANTASY: Moonlit Melodies Concert",
      "published": "2026-12-02T09:00:18+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 6167,
+     "views": 6366,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/lo74wDAxQY0/hqdefault.jpg"
     },
@@ -4478,7 +4460,7 @@
      "title": "「Shadows Foretold -APOCALYPSIS NOCTIS-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
      "published": "2026-12-02T08:59:38+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 5683,
+     "views": 5867,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/8IbruP-2NNE/hqdefault.jpg"
     },
@@ -4487,7 +4469,7 @@
      "title": "「Midnight Waves on the Water -Disquiet-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
      "published": "2026-12-01T08:59:12+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 4038,
+     "views": 4104,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/az7kk9-Lg0I/hqdefault.jpg"
     },
@@ -4496,7 +4478,7 @@
      "title": "「Blest Be the Moonlight -LUNA-」from Piano Collections - FINAL FANTASY: Moonlit Melodies Concert",
      "published": "2026-12-02T08:57:14+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 3560,
+     "views": 3626,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/V5hZkLBor0A/hqdefault.jpg"
     },
@@ -4505,18 +4487,9 @@
      "title": "「In Celestial Circles -Starlit Waltz-」from Piano Collections - FINAL FANTASY: Moonlit Melodies",
      "published": "2026-12-01T08:58:27+00:00",
      "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 3478,
+     "views": 3533,
      "short": false,
      "thumb": "https://i.ytimg.com/vi/Xdld001m-nA/hqdefault.jpg"
-    },
-    {
-     "id": "y2tomy7gRvE",
-     "title": "「Snowfall in My Heart -Melancholia-」from Piano Collections - FINAL FANTASY: Moonlit Melodies Concert",
-     "published": "2026-12-02T08:58:15+00:00",
-     "channel": "SQUARE ENIX MUSIC Channel",
-     "views": 3261,
-     "short": false,
-     "thumb": "https://i.ytimg.com/vi/y2tomy7gRvE/hqdefault.jpg"
     }
    ],
    "skippedChannels": [],
